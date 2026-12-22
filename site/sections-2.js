@@ -10,14 +10,14 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">09 / System</span>Color<br/><span style="color:var(--stone)">Two surfaces. One signal. Earth in photography.</span></div>
     <div>
-      <h2>Mostly nothing.<br/>Then a flare.</h2>
+      <h2>Mostly Nothing.<br/>Then A Flare.</h2>
       <p class="lede">The Powerus palette is intentionally restrained. Bone and char carry 95% of every surface. Ember is a signal — used at less than 5% of any composition, exclusively for live states, key callouts, and rare brand moments. Color in the brand comes through photography, not UI.</p>
     </div>
   </div>
 
   <h3><span class="num" style="color:var(--ember)">08.1</span> Core palette · brand surfaces</h3>
   <div class="palette">
-    <div class="swatch bone"><div class="role">Primary surface</div><div><div class="name">Bone</div><div class="codes">#F5F1E8<br/>R245 G241 B232<br/>OKLCH 95% 0.012 88</div></div></div>
+    <div class="swatch bone"><div class="role">Primary surface</div><div><div class="name">Bone</div><div class="codes">#FDFAF3<br/>R253 G250 B243<br/>OKLCH 99% 0.010 89</div></div></div>
     <div class="swatch char"><div class="role">Primary ink</div><div><div class="name">Char</div><div class="codes">#161616<br/>R22 G22 B22<br/>OKLCH 16% 0 0</div></div></div>
     <div class="swatch graphite"><div class="role">Secondary ink</div><div><div class="name">Graphite</div><div class="codes">#3A3A38<br/>R58 G58 B56<br/>OKLCH 30% 0.003 95</div></div></div>
     <div class="swatch stone"><div class="role">Tertiary / meta</div><div><div class="name">Stone</div><div class="codes">#9A938A<br/>R154 G147 B138<br/>OKLCH 64% 0.014 80</div></div></div>
@@ -30,7 +30,7 @@ add(`
     </div>
     <div>
       <h4>Ember rules</h4>
-      <p>Ember was the legacy primary. In V2.0 it is demoted to a signal color and protected as a recognition asset. Use only for: live indicators, hazard or alert states, single-stat hero callouts, isolated wordmark moments in motion, and one (1) merch hit per drop.</p>
+      <p>Ember was the legacy primary. It is now a signal color and protected as a recognition asset. Use only for: live indicators, hazard or alert states, single-stat hero callouts, isolated wordmark moments in motion, and one (1) merch hit per drop.</p>
       <p style="margin-top:14px;">Never as a brand surface. Never as a CTA fill on body pages. Never gradient-blended.</p>
     </div>
   </div>
@@ -51,6 +51,7 @@ add(`
     <div class="u-stone">STONE · 10%</div>
     <div class="u-ember">5%</div>
   </div>
+  <p style="margin-top:14px; color:var(--graphite); font-size:14px;">On the web, dark pages sit on #121211 with panels at #1E1E1D, and all text is bone. Selected states and primary buttons are bone, not ember.</p>
   <p style="margin-top:14px; color:var(--graphite); font-size:14px;">If you exceed 5% Ember on a surface, you are using it wrong. Pull it back. Let the photography carry the warmth.</p>
 </section>
 `);
@@ -63,35 +64,50 @@ add(`
 <section id="typography" class="page">
   <span class="page-num">PG <span>10</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">10 / System</span>Typography<br/><span style="color:var(--stone)">Manrope. Plus a monospace.</span></div>
+    <div class="meta"><span class="num">10 / System</span>Typography<br/><span style="color:var(--stone)">Tektur. Manrope. JetBrains Mono.</span></div>
     <div>
-      <h2>One family.<br/>Used loud.</h2>
-      <p class="lede">Manrope across the system. Display set huge, tight, and confident. JetBrains Mono carries technical labels, readouts, and metadata. Two fonts is plenty. Discipline beats variety.</p>
+      <h2>Tektur Leads.<br/>Manrope Explains.</h2>
+      <p class="lede">Tektur Custom sets every headline and product name. Manrope carries sub-heads, body copy, and large numerals. JetBrains Mono carries labels, readouts, and buttons. Three voices, each with one job.</p>
     </div>
   </div>
 
-  <h3><span class="num" style="color:var(--ember)">09.1</span> The scale</h3>
+  <div class="tk-hero" aria-hidden="true">
+    <span class="tk-word">Autonomy</span>
+    <span class="tk-note">Tektur Custom R16 · v2.9 · Display cut</span>
+  </div>
+  <div class="tk-glyphs" aria-label="Tektur Custom character set">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>abcdefghijklmnopqrstuvwxyz<br/>0123456789</div>
+
+  <h3 style="margin-top:64px;"><span class="num">09.1</span> The scale</h3>
   <div class="type-scale">
-    <div class="type-row"><div class="meta">Display / D1</div><div class="specimen t-display">Powering autonomy.</div><div class="specs">Manrope 800<br/>96 / 88 / -0.05em<br/>Headlines, covers</div></div>
-    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">The mission extends.</div><div class="specs">Manrope 700<br/>64 / 64 / -0.04em<br/>Section opens</div></div>
-    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Counter-drone interceptor.</div><div class="specs">Manrope 700<br/>44 / 46 / -0.03em<br/>Sub-sections</div></div>
-    <div class="type-row"><div class="meta">Heading / H3</div><div class="specimen t-h3">Built American. Shipped quiet.</div><div class="specs">Manrope 600<br/>28 / 32 / -0.02em<br/>Block titles</div></div>
-    <div class="type-row"><div class="meta">Lede / L1</div><div class="specimen t-lede">A 3D-printed, foldable 12-inch system engineered for thrust-to-weight performance the field demands.</div><div class="specs">Manrope 400<br/>22 / 31 / -0.01em<br/>Intros</div></div>
+    <div class="type-row"><div class="meta">Display / D1</div><div class="specimen t-display">Autonomy</div><div class="specs">Tektur 400<br/>96+ / 1.0 / 0<br/>Heroes, covers</div></div>
+    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">Guardian 3</div><div class="specs">Tektur 400<br/>64 / 1.0 / -0.035em<br/>Product names, section opens</div></div>
+    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Counter-Drone Interceptor</div><div class="specs">Tektur 400<br/>44 / 1.05 / -0.035em<br/>Short headlines</div></div>
+    <div class="type-row"><div class="meta">Sub-head / H3</div><div class="specimen t-h3">Built American. Shipped quiet.</div><div class="specs">Manrope 400<br/>28 / 32 / -0.02em<br/>Block titles</div></div>
+    <div class="type-row"><div class="meta">Numeral / N1</div><div class="specimen t-num">340</div><div class="specs">Manrope 400<br/>64 / 1.0 / -0.04em<br/>Callout stats</div></div>
+    <div class="type-row"><div class="meta">Lede / L1</div><div class="specimen t-lede">Fully autonomous flight and intercept, with onboard seekers and computing.</div><div class="specs">Manrope 400<br/>22 / 31 / -0.01em<br/>Intros</div></div>
     <div class="type-row"><div class="meta">Body / B1</div><div class="specimen t-body">Powerus builds the systems the mission can't fail without. We work in the field. The lab is the field. Every system is American-made, accountable, and shipped.</div><div class="specs">Manrope 400<br/>17 / 26<br/>Long-form</div></div>
-    <div class="type-row"><div class="meta">Small / B2</div><div class="specimen t-small">Pursuant to Executive Order 14307. Blue UAS Approved. Specifications subject to revision.</div><div class="specs">Manrope 500<br/>14 / 21<br/>Caption / legal</div></div>
-    <div class="type-row"><div class="meta">Label / U1</div><div class="specimen t-label">Mission Systems · Tandem Defense</div><div class="specs">Manrope 700<br/>13 / 17 / +0.16em<br/>UI labels, captions</div></div>
-    <div class="type-row"><div class="meta">Mono / M1</div><div class="specimen t-mono">[ MISSION SYSTEMS // TANDEM DEFENSE ]</div><div class="specs">JetBrains Mono 500<br/>11 / 17 / +0.22em<br/>Labels, readouts</div></div>
+    <div class="type-row"><div class="meta">Small / B2</div><div class="specimen t-small">Pursuant to Executive Order 14307. Specifications subject to revision.</div><div class="specs">Manrope 500<br/>14 / 21<br/>Caption / legal</div></div>
+    <div class="type-row"><div class="meta">Label / M1</div><div class="specimen t-mono">Squad-organic kinetic C-UAS</div><div class="specs">JetBrains Mono 500<br/>11 / 17 / +0.16em<br/>Labels, readouts, buttons</div></div>
   </div>
 
-  <div class="col-2" style="margin-top:48px;">
+  <div class="col-3" style="margin-top:48px;">
     <div>
-      <h3><span class="num" style="color:var(--ember)">09.2</span> Display setting</h3>
-      <p>Set display sizes between 64–240px. Tracking always negative: -0.04em at 64px, -0.05em at 96px+. Leading 0.88–0.95. Wrap by hand — never let display type orphan a single word on its own line.</p>
+      <h3><span class="num">09.2</span> Setting Tektur</h3>
+      <p>One weight, 400. Capitalize Every Word when a headline runs longer than one. Tracking is 0 on hero words and -0.035em on headlines. Leading is 1.0. Wrap by hand and never leave a single short word alone on its own line.</p>
+      <p>Tektur is for headlines and product names only. Never set body copy, sentences, labels, or stats in it.</p>
     </div>
     <div>
-      <h3><span class="num" style="color:var(--ember)">09.3</span> The bracket convention</h3>
-      <p style="font-family:var(--mono); font-size:13px; letter-spacing:0.16em; color:var(--char);">[ POWERUS // BRAND OPERATING SYSTEM ]</p>
-      <p style="margin-top:14px;">Square brackets and double-slashes are reserved for the section eyebrow, certification chips, and operating-context labels. They are part of the brand voice. Never decorative.</p>
+      <h3><span class="num">09.3</span> Lock the Display cut</h3>
+      <p>The font has an optical-size axis. Left on automatic, its letter shapes change with size. Always pin it to the Display cut.</p>
+      <pre class="tk-code">font-family: "Tektur Custom";
+font-weight: 400;
+font-variation-settings: "opsz" 144;</pre>
+      <p>In Figma and Office, install the Display cut from the <a href="#downloads" style="text-decoration:underline;">Asset Library</a>.</p>
+    </div>
+    <div>
+      <h3><span class="num">09.4</span> The corner bracket</h3>
+      <p style="margin:6px 0 22px;"><span class="v3-bracket">Compact ISR</span></p>
+      <p>Four corner marks frame one short mono label: a product class or a single hero word. One per composition. Never around photos, buttons, or paragraphs.</p>
     </div>
   </div>
 </section>
@@ -107,8 +123,8 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">11 / System</span>Grid<br/>&amp; Layout</div>
     <div>
-      <h2>Engineered<br/>composition.</h2>
-      <p class="lede">A 12-column grid with 24px gutters and 64px outer margins. Two-column splits dominate body copy. The faint 32px square grid is the brand's substrate — visible at low intensity behind everything we make.</p>
+      <h2>Engineered<br/>Composition.</h2>
+      <p class="lede">The page grid is visible. Hairline columns run margin to margin, horizontal rules mark every section, and content sits in the cells between them. A faint 48px square grid sits behind it all.</p>
     </div>
   </div>
 
@@ -118,31 +134,30 @@ add(`
       <div></div><div></div><div></div><div></div><div></div><div></div>
     </div>
     <div class="grid-meta">
-      <span>12 COLUMNS · 24 PX GUTTER · 64 PX MARGIN</span>
-      <span>BASELINE 8 PX</span>
+      <span>142 × 112 PX MODULE · 65 PX MARGIN</span>
+      <span>1 PX HAIRLINE</span>
     </div>
   </div>
 
   <div class="col-3" style="margin-top:48px;">
     <div>
       <h3><span class="num" style="color:var(--ember)">10.1</span> Square substrate</h3>
-      <p>32×32 grid at 4–6% char on bone surfaces. 4–8% bone on char surfaces. Always present, never dominant.</p>
+      <p>48 × 48 px grid at 2–3% of the ink color, on bone and on dark surfaces. Always present, never dominant.</p>
     </div>
     <div>
       <h3><span class="num" style="color:var(--ember)">10.2</span> Hairline rules</h3>
-      <p>1px char/15% to separate stat blocks, body sections, and table rows. Never thicker. Never colored.</p>
+      <p>1px, char at 14% on bone or white at 8% on dark. Every line ends on another line. Lines never run through text, photos, or cards. Never thicker. Never colored.</p>
     </div>
     <div>
-      <h3><span class="num" style="color:var(--ember)">10.3</span> Stat tables</h3>
-      <p>Always paired columns. Mono key, mono value, hairline rule beneath. Tabular numerals. Right-aligned values.</p>
+      <h3><span class="num" style="color:var(--ember)">10.3</span> Callout cells</h3>
+      <p>One stat per grid cell. Mono label with the unit above, large Manrope numeral below, both centered. Four callouts per product, no more.</p>
     </div>
   </div>
 
   <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">10.4</span> The slick layout — canonical pattern</h3>
-  <p style="color:var(--graphite); margin-bottom:18px; max-width:none;">All single-product collateral inherits this composition: oversized product name (display), product photo aligned to right two-thirds, mono context label, certification chips, paired stat tables, brand mark bottom-left, contact bottom-right.</p>
-  <div class="placeholder" style="max-width:520px; aspect-ratio: 1518/2149;">
-    <span class="corner-tag">REF / SLICK CANONICAL</span>
-    <img src="assets/refs/slick-matrix-12.png" alt="Matrix-12 product slick" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;"/>
+  <p style="color:var(--graphite); margin-bottom:18px; max-width:none;">All single-product collateral inherits this composition: lockup and status line across the top, product name in Tektur with its class in corner brackets, a two-line summary, the cutout centered between four callout stats, four feature cells with line icons, then availability, price, contact, and square certification chips. Hairlines divide every cell. Ember appears only on a video link.</p>
+  <div class="placeholder" style="max-width:520px; aspect-ratio: 1632/2112;">
+    <img src="assets/refs/slick-matrix-7i.png" alt="Matrix 7i product slick" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;"/>
   </div>
 </section>
 `);
@@ -157,7 +172,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">12 / System</span>Iconography</div>
     <div>
-      <h2>Drawn like<br/>diagrams.</h2>
+      <h2>Drawn Like<br/>Diagrams.</h2>
       <p class="lede">Icons are technical, not decorative. Single-weight 1.5px strokes on a 24px grid. Open terminals. No fills. They read like field manual schematics, not app store glyphs.</p>
     </div>
   </div>
@@ -203,7 +218,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">13 / Photography</span>Photography<br/>Principles</div>
     <div>
-      <h2>Story before<br/>spec sheet.</h2>
+      <h2>Story Before<br/>Spec Sheet.</h2>
       <p class="lede">Photography is where the warmth lives. Every image tells the story of an outcome — a defended border, a contained burn, a yield brought in — not a product on a stand. The brand is muted so the world can be vivid.</p>
     </div>
   </div>
@@ -280,7 +295,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">14 / Photography</span>Shot Lists<br/><span style="color:var(--stone)">Per vertical · per shoot.</span></div>
     <div>
-      <h2>What we<br/>always get.</h2>
+      <h2>What We<br/>Always Get.</h2>
       <p class="lede">Every shoot returns these frames at minimum. They form the spine of the image library and guarantee the brand is operable across web, social, and sales surfaces without staged b-roll.</p>
     </div>
   </div>
@@ -318,7 +333,7 @@ add(`
   <div class="section-head">
     <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--ember)">15 / Photography</span>Photo Grade<br/>&amp; LUT recipe</div>
     <div>
-      <h2 style="color:var(--bone)">The Powerus<br/>look.</h2>
+      <h2 style="color:var(--bone)">The Powerus<br/>Look.</h2>
       <p class="lede" style="color:var(--dust)">A defined post-processing recipe applied to every published image. Lifted shadows, rolled-off highlights, desaturated greens and cyans, warm ochre tilt in midtones. Anyone shooting for Powerus calibrates to this curve.</p>
     </div>
   </div>
@@ -602,7 +617,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">16 / Video</span>Video<br/>Principles</div>
     <div>
-      <h2>Cinema, not<br/>commercial.</h2>
+      <h2>Cinema, Not<br/>Commercial.</h2>
       <p class="lede">Powerus video is field documentary with theatrical pacing. We hold shots until they finish breathing. Sound carries weight. Type is sparse and mono. Music is restrained. The mission tells the story; we get out of its way.</p>
     </div>
   </div>
@@ -736,7 +751,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">17 / Video</span>Video<br/>Templates</div>
     <div>
-      <h2>Five formats.<br/>One library.</h2>
+      <h2>Five Formats.<br/>One Library.</h2>
       <p class="lede">Every Powerus film fits one of five templates. Each carries a fixed beat structure, runtime, and end-card. Editors do not improvise format; they fill it.</p>
     </div>
   </div>
@@ -833,7 +848,7 @@ add(`
   <div class="section-head">
     <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">18 / Motion</span>Motion<br/>Principles<br/><span style="color:var(--stone)">Mechanical. Intentional.</span></div>
     <div>
-      <h2 style="color:var(--bone);">How the brand<br/>moves.</h2>
+      <h2 style="color:var(--bone);">How The Brand<br/>Moves.</h2>
       <p class="lede" style="color:var(--dust);">Three signature behaviors. Every Powerus surface — film, app, deck, web — uses these and only these. Motion in our system behaves like instrumentation, not animation. Things deploy, latch, and read out. They don't perform.</p>
     </div>
   </div>
@@ -920,8 +935,8 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">19 / Application</span>Web<br/>Components</div>
     <div>
-      <h2>Built like<br/>the slicks.</h2>
-      <p class="lede">The Powerus web inherits the slick layout language: oversized display, hairline structure, monospace metadata, restrained motion. These are the canonical building blocks.</p>
+      <h2>Built Like<br/>The Slicks.</h2>
+      <p class="lede">The web and the slicks share one layout language: Tektur names, visible hairline grid, monospace labels, restrained motion. These are the canonical building blocks.</p>
     </div>
   </div>
 
@@ -929,11 +944,11 @@ add(`
     <div class="comp-tile">
       <h4>18.1 / Buttons</h4>
       <div style="display:flex; gap:12px; flex-wrap:wrap;">
-        <button class="web-button">Request brief <span class="arrow">→</span></button>
+        <button class="web-button">Request briefing <span class="arrow">→</span></button>
         <button class="web-button ghost">Read the spec <span class="arrow">→</span></button>
-        <button class="web-button ember">Live demo <span class="arrow">→</span></button>
+        <a class="v3-link" href="#components">View specs <span aria-hidden="true">→</span></a>
       </div>
-      <p style="margin-top:18px; color:var(--graphite); font-size:14px;">Char primary, char ghost, ember reserved for one CTA per page. Mono labels, +0.22em tracked.</p>
+      <p style="margin-top:18px; color:var(--graphite); font-size:14px;">One filled button per view, outline for the rest, underlined text link for everything smaller. Square corners. Mono labels, +0.14em tracked. On dark, the fill is bone. Never ember.</p>
     </div>
 
     <div class="comp-tile">
@@ -943,7 +958,7 @@ add(`
         <span class="chip"><img class="cert-icon" src="assets/cert/ndaa.png" alt=""/>NDAA-Compliant</span>
         <span class="chip"><img class="cert-icon" src="assets/cert/blue-uas.png" alt=""/>Blue UAS</span>
       </div>
-      <p style="margin-top:18px; color:var(--graphite); font-size:14px;">Hairline border, mono caps, +0.18em tracked. Ember reserved for active certifications.</p>
+      <p style="margin-top:18px; color:var(--graphite); font-size:14px;">Rounded on the web, square-cornered on slicks. Show only the certifications that product holds.</p>
     </div>
 
     <div class="comp-tile">
@@ -958,7 +973,7 @@ add(`
 
     <div class="comp-tile">
       <h4>18.4 / Telemetry list</h4>
-      <div class="data-readout"><span>System</span><span>MATRIX-12</span></div>
+      <div class="data-readout"><span>System</span><span>MATRIX 7I</span></div>
       <div class="data-readout"><span>Status</span><span style="color:var(--ember)">● LIVE · ON STATION</span></div>
       <div class="data-readout"><span>Altitude</span><span>4,820 M</span></div>
       <div class="data-readout"><span>Heading</span><span>082°</span></div>
@@ -968,14 +983,13 @@ add(`
     <div class="comp-tile" style="grid-column:1/-1;">
       <h4>18.5 / Page header pattern</h4>
       <div style="border:1px solid var(--hairline); padding:32px; background:var(--bone);">
-        <div style="font-family:var(--mono); font-size:10.5px; letter-spacing:0.22em; color:var(--graphite); margin-bottom:18px;">[ MISSION SYSTEMS // TANDEM DEFENSE ]</div>
-        <div style="font-size:96px; font-weight:400; letter-spacing:-0.05em; line-height:0.92;">Matrix<br/>12</div>
+        <div class="ph-name"><span class="tek">Matrix 7i</span><span class="v3-bracket">Intelligent FPV Quad</span></div>
         <div style="display:flex; gap:10px; margin:18px 0;">
           <span class="chip"><img class="cert-icon" src="assets/cert/us-flag.png" alt=""/>US Manufactured</span>
           <span class="chip"><img class="cert-icon" src="assets/cert/ndaa.png" alt=""/>NDAA-Compliant</span>
-          <span class="chip"><img class="cert-icon" src="assets/cert/blue-uas.png" alt=""/>Blue UAS Cleared</span>
+          
         </div>
-        <div style="font-size:22px; max-width:50ch; color:var(--graphite); letter-spacing:-0.01em;">A 3D-printed, foldable 12-inch system engineered for thrust-to-weight performance the field demands.</div>
+        <div style="font-size:22px; max-width:50ch; color:var(--graphite); letter-spacing:-0.01em;">Matrix 7i takes the Matrix 7 airframe and programs it to intercept like a Guardian 2. Semi-autonomous, on the same parts and toolset as the Matrix fleet.</div>
       </div>
     </div>
   </div>
@@ -992,7 +1006,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">20 / Application</span>Asset<br/>Library<br/><span style="color:var(--stone)">Take what you need.</span></div>
     <div>
-      <h2>Take it.<br/>Use it right.</h2>
+      <h2>Take It.<br/>Use It Right.</h2>
       <p class="lede">Logos, icons, certifications, and tokens — pulled directly from this document. Product photography and cutouts live in the Image Bank. Every file is the canonical version. If a partner or vendor needs something, send them this page; if they need more, they don't have it for a reason.</p>
     </div>
   </div>
@@ -1000,9 +1014,9 @@ add(`
   <div class="dl-summary">
     <div><span class="num" style="color:var(--ember)">01</span><span class="count">12</span><span class="label">Logo files</span></div>
     <div><span class="num" style="color:var(--ember)">02</span><span class="count">3</span><span class="label">Certifications</span></div>
-    <div><span class="num" style="color:var(--ember)">03</span><span class="count">2</span><span class="label">Tokens</span></div>
+    <div><span class="num" style="color:var(--ember)">03</span><span class="count">3</span><span class="label">Type &amp; tokens</span></div>
   </div>
-  <a class="ib-jump" href="#image-bank"><span>Product photography &amp; cutouts · 59 files</span><span>Go to Image Bank →</span></a>
+  <a class="ib-jump" href="#image-bank"><span>Product photography &amp; cutouts · <b id="ib-total"></b> files</span><span>Go to Image Bank →</span></a>
 
   <!-- 20.1 LOGOS -->
   <div class="dl-group">
@@ -1054,15 +1068,22 @@ add(`
     <div class="dl-rows" data-group="tokens">
       <div class="dl-row">
         <span class="idx">01</span>
-        <span class="thumb" style="background:linear-gradient(180deg,#F5F1E8 0 25%,#161616 25% 50%,#3A3A38 50% 75%,#FF6200 75% 100%);"></span>
+        <span class="thumb" style="background:linear-gradient(180deg,#FDFAF3 0 25%,#161616 25% 50%,#3A3A38 50% 75%,#FF6200 75% 100%);"></span>
         <span class="name">Brand color tokens<span class="file">powerus-tokens.css</span></span>
         <span class="fmt">CSS · vars</span><span class="dims">8 tokens</span><span class="wt">~1 KB</span>
         <a class="dl-cta" href="#" data-gen-tokens="css" download="powerus-tokens.css">Download</a>
       </div>
       <div class="dl-row">
         <span class="idx">02</span>
+        <span class="thumb"><span class="tek" style="font-size:32px;">Aa</span></span>
+        <span class="name">Headline font<span class="file">tektur-custom-r16-v2.9.zip</span></span>
+        <span class="fmt">TTF · WOFF2</span><span class="dims">Display · Text · Variable</span><span class="wt">53 KB</span>
+        <a class="dl-cta" href="assets/fonts/tektur-custom-r16-v2.9.zip" download="tektur-custom-r16-v2.9.zip">Download</a>
+      </div>
+      <div class="dl-row">
+        <span class="idx">03</span>
         <span class="thumb"><span style="font-family:var(--sans); font-weight:300; font-size:34px; letter-spacing:-0.04em;">Aa</span></span>
-        <span class="name">Type stack<span class="file">manrope + jetbrains-mono</span></span>
+        <span class="name">Body &amp; mono fonts<span class="file">manrope + jetbrains-mono</span></span>
         <span class="fmt">External</span><span class="dims">Google Fonts</span><span class="wt">CDN</span>
         <a class="dl-cta" href="https://fonts.google.com/?selection.family=Manrope|JetBrains+Mono" target="_blank" rel="noopener" style="background:transparent;color:var(--char);">Open</a>
       </div>
@@ -1089,28 +1110,23 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">21 / Application</span>Collateral</div>
     <div>
-      <h2>The brand,<br/>applied.</h2>
+      <h2>The Brand,<br/>Applied.</h2>
       <p class="lede">Sales sheets, decks, applied surfaces — every output inherits the same composition language: utility chrome at the edges, a single dominant idea in the center, and copy that earns its space.</p>
     </div>
   </div>
 
   <h3><span class="num" style="color:var(--ember)">21.1</span> Sales sheets · canonical references</h3>
-  <div class="col-2" style="margin-top:18px;">
-    <div style="position:relative;">
-      <div class="corner mono mono-sm" style="position:absolute; top:8px; right:8px; color:var(--stone);">REF / GUARDIAN-1</div>
-      <img src="assets/refs/slick-guardian.png" alt="" style="width:100%; border:1px solid var(--hairline); display:block;"/>
-    </div>
-    <div style="position:relative;">
-      <div class="corner mono mono-sm" style="position:absolute; top:8px; right:8px; color:var(--stone);">REF / xFOLD SPY</div>
-      <img src="assets/refs/slick-xfold.png" alt="" style="width:100%; border:1px solid var(--hairline); display:block;"/>
-    </div>
+  <div class="slick-grid">
+    <figure><a href="assets/refs/slick-guardian-3.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-guardian-3.png" alt="Guardian 3 product slick"/></a><figcaption>REF / GUARDIAN 3</figcaption></figure>
+    <figure><a href="assets/refs/slick-matrix-7i.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-matrix-7i.png" alt="Matrix 7i product slick"/></a><figcaption>REF / MATRIX 7I</figcaption></figure>
+    <figure><a href="assets/refs/slick-xfold-spy.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-xfold-spy.png" alt="xFold Spy product slick"/></a><figcaption>REF / XFOLD SPY</figcaption></figure>
   </div>
 
   <div class="hairline" style="margin-top:64px; padding-top:24px;">
     <div class="col-2 colophon">
       <div>
         <div class="mono">[ COLOPHON ]</div>
-        <p style="margin-top:12px;">Powerus Brand Operating System V2.0. Issued November 2026 by the Powerus Brand Office. Set in Manrope and JetBrains Mono. This document is internal and is updated quarterly. Questions, exceptions, and revision requests: <span style="font-family:var(--mono); letter-spacing:0.16em;">squid@power.us</span>.</p>
+        <p style="margin-top:12px;">Powerus Brand Operating System V3.0. Issued December 2026 by the Powerus Brand Office. Set in Tektur Custom, Manrope, and JetBrains Mono. This document is internal and is updated quarterly. Questions, exceptions, and revision requests: <span style="font-family:var(--mono); letter-spacing:0.16em;">squid@power.us</span>.</p>
       </div>
       <div style="text-align:right;">
         <div class="mono">END / BBL_001</div>
@@ -1135,8 +1151,8 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">16 / Photography</span>Image<br/>Bank<br/><span style="color:var(--stone)">By product.</span></div>
     <div>
-      <h2>Every product.<br/>Ready to use.</h2>
-      <p class="lede">Approved photography and transparent cutouts for every Powerus product, synced from the design system. Filter by product or type, click any frame to download the full-resolution file, or grab a whole product at once.</p>
+      <h2>Every Product.<br/>Ready To Use.</h2>
+      <p class="lede">Approved photography and transparent cutouts for every Powerus product, synced with the new power.us. Files tagged New are on the new site. Filter by product or type, click any frame to download the full-resolution file, or grab a whole product at once.</p>
     </div>
   </div>
   <p class="ib-intro">Cutouts sit on bone, char, or a texture — never add a drop shadow or a colored outline. Photography follows the grade and shot-list rules on the pages that follow.</p>

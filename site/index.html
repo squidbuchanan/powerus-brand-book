@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Powerus / Brand Operating System / V2.0</title>
+<title>Powerus / Brand Operating System / V3.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -11,6 +11,8 @@
 <link rel="stylesheet" href="sections.css?v=80" />
 <link rel="stylesheet" href="hero-intro.css?v=4" />
 <link rel="stylesheet" href="social.css?v=1" />
+<link rel="preload" href="assets/fonts/TekturCustomR16-VF.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="v3.css?v=1" />
 <!-- Declared so the bundler inlines these and exposes them via window.__resources.
      JS files build DOM with these paths at runtime; the runtime fixup below
      rewrites attributes to blob URLs after each script runs. -->
@@ -27,7 +29,7 @@
 <div class="utility">
   <div class="util-l">
     <button class="nav-toggle" id="nav-toggle" aria-label="Open contents" aria-expanded="false"><span class="bars"></span><span class="nt-label" id="nt-label">Contents</span></button>
-    <span class="live">LIVE / V2.0 / NOV 2026</span>
+    <span class="live">LIVE / V3.0 / DEC 2026</span>
   </div>
   <div class="util-c">INTERNAL // SALES // DESIGN</div>
   <div class="util-r">
@@ -46,7 +48,7 @@
   </div>
   <div class="rail-meta">
     Brand Operating System<br/>
-    V2.0 — November 2026<br/>
+    V3.0 — December 2026<br/>
     Issued by Brand Office
   </div>
   <nav>
@@ -158,15 +160,16 @@
 })();
 </script>
 <script src="toc.js?v=4"></script>
-<script src="sections.js?v=58"></script>
-<script src="sections-2.js?v=57"></script>
-<script src="sections-3.js?v=1"></script>
-<script src="sections-4.js?v=1"></script>
-<script src="social.js?v=2"></script>
+<script src="sections.js?v=59"></script>
+<script src="sections-2.js?v=58"></script>
+<script src="sections-3.js?v=2"></script>
+<script src="sections-4.js?v=2"></script>
+<script src="social.js?v=3"></script>
 <script src="reorder-motion.js?v=5"></script>
-<script src="hero-intro.js?v=7"></script>
+<script src="hero-intro.js?v=8"></script>
 <script src="cover-motion.js?v=15"></script>
-<script src="asset-bank.js?v=3"></script>
+<script src="bank-data.js?v=1"></script>
+<script src="asset-bank.js?v=4"></script>
 <script>
   // After all section scripts have run synchronously, sweep the whole
   // document once so any literal assets/* paths inside JS-injected
@@ -328,12 +331,12 @@
     a.addEventListener('click', (ev) => {
       ev.preventDefault();
       const css = [
-        '/* Powerus brand tokens — V2.0 / November 2026 */',
+        '/* Powerus brand tokens — V3.0 / December 2026 */',
         '/* Issued by the Powerus Brand Office. Do not modify. */',
         '',
         ':root {',
         '  /* Brand surfaces */',
-        '  --powerus-bone:     #F5F1E8;  /* Primary surface */',
+        '  --powerus-bone:     #FDFAF3;  /* Primary surface */',
         '  --powerus-char:     #161616;  /* Primary ink */',
         '  --powerus-graphite: #3A3A38;  /* Secondary ink */',
         '  --powerus-stone:    #9A938A;  /* Tertiary / meta */',
@@ -347,7 +350,8 @@
         '  --powerus-dust:     #C2B5A0;',
         '  --powerus-basalt:   #2B2925;',
         '',
-        '  /* Type stack */',
+        '  /* Type stack. Tektur: headlines only, weight 400, font-variation-settings: "opsz" 144 */',
+        "  --powerus-display: 'Tektur Custom', system-ui, sans-serif;",
         "  --powerus-sans: 'Manrope', system-ui, sans-serif;",
         "  --powerus-mono: 'JetBrains Mono', ui-monospace, monospace;",
         '}',

@@ -16,7 +16,7 @@ add(`
   <div class="top-block">
     <div>
       <div class="mono mono-md" style="margin-bottom:18px;">[ POWERUS // BRAND OPERATING SYSTEM ]</div>
-      <div style="font-family:var(--sans); font-weight:600; font-size:10.5px; letter-spacing:0.22em; text-transform:uppercase; color:var(--graphite);">Internal Reference · V2.0 · November 2026</div>
+      <div style="font-family:var(--sans); font-weight:600; font-size:10.5px; letter-spacing:0.22em; text-transform:uppercase; color:var(--graphite);">Internal Reference · V3.0 · December 2026</div>
     </div>
     <div style="display:flex; align-items:flex-end; gap:32px;">
       <div class="meta" style="line-height:1.9; text-align:right;">
@@ -29,8 +29,8 @@ add(`
 
   <div class="word" style="letter-spacing: -0.05em; line-height: 0.9;" data-headline>
     <span class="line"><span class="line-ink">Powering</span><span class="redact" aria-hidden="true"></span></span><br/>
-    <span class="line"><span class="line-ink">the future</span><span class="redact" aria-hidden="true"></span></span><br/>
-    <span class="line"><span class="line-ink">of autonomy<span class="em">.</span></span><span class="redact" aria-hidden="true"></span></span>
+    <span class="line"><span class="line-ink">The Future</span><span class="redact" aria-hidden="true"></span></span><br/>
+    <span class="line"><span class="line-ink">Of Autonomy<span class="em">.</span></span><span class="redact" aria-hidden="true"></span></span>
   </div>
 
   <div class="bottom">
@@ -40,7 +40,7 @@ add(`
     </div>
     <div>
       <div class="stat-k">Version</div>
-      <div class="stat-v">2.0 · NOV 2026</div>
+      <div class="stat-v">3.0 · DEC 2026</div>
     </div>
     <div>
       <div class="stat-k">Custodian</div>
@@ -109,7 +109,7 @@ add(`
   <span class="page-num">PG <span>02</span><span class="of">/</span>21</span>
   <div class="eyebrow"><span class="bracket">[</span> 02 / Foundation / Manifesto · The Axioms <span class="bracket">]</span></div>
   <div class="manifesto">
-    Autonomy is not a product. It is a <span class="em">posture</span>.
+    Autonomy Is Not A Product. It Is A <span class="em">Posture</span>.
   </div>
   <p style="color:var(--dust); max-width:60ch; margin-top:32px; font-size:15px; line-height:1.7;">Seven axioms. Strong opinions, not aspirational values. The standard the company is built to defend — quotable in a hearing, defensible in a press cycle, true today and true in fifty years. Every page that follows is downstream of these.</p>
 
@@ -163,14 +163,14 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">03 / Foundation</span>Mission<br/>&amp; Verticals<br/><span style="color:var(--stone)">Where we operate.</span></div>
     <div>
-      <h2>The mission<br/>extends.</h2>
+      <h2>The Mission<br/>Extends.</h2>
       <p class="lede">Defense is the spine. But autonomy compounds anywhere a human life is at stake or a critical system is at the edge of failure. The brand follows the mission, not the sector.</p>
     </div>
   </div>
 
   <div class="vertical-grid">
     <div class="v-card feat">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/defense-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-defense.jpg')"></div>
       <div class="body">
         <div class="name">Defense &amp; ISR.</div>
         <p class="blurb">Intelligence, surveillance, reconnaissance, strike, force protection. The work that pays for the mission and proves the platform.</p>
@@ -178,37 +178,37 @@ add(`
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/fire-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-wildfire.jpg')"></div>
       <div class="body"><div class="name">Wildfire response.</div><p class="blurb">Autonomous detection, navigation, aerial suppression, night operations. Frontline saves, not aerial b-roll.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/agriculture-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-agriculture.jpg')"></div>
       <div class="body"><div class="name">Precision agriculture.</div><p class="blurb">High-payload crop spraying, field mapping, large-scale operations. Yield, water, livestock, across acreage no human can walk.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/maritime-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-maritime.jpg')"></div>
       <div class="body"><div class="name">Maritime operations.</div><p class="blurb">Autonomous vessels, drone-from-vessel, fleet conversion, persistent patrol. Aligned with Navy Project 33.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/search-rescue-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-emergency.jpg')"></div>
       <div class="body"><div class="name">Emergency response.</div><p class="blurb">Search &amp; rescue, disaster relief, medical delivery, medevac. When the weather closes and a human can't go in.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/logistics-hero.jpg')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-logistics.jpg')"></div>
       <div class="body"><div class="name">Logistics &amp; resupply.</div><p class="blurb">Heavy-lift delivery, point-to-point cargo, oil &amp; gas operations. Move what matters, where it's hardest.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/counter-uas-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-counter-uas.jpg')"></div>
       <div class="body"><div class="name">Counter-UAS.</div><p class="blurb">Secure operations in contested environments. GPS-denied, EW-resistant, kinetic defeat of hostile UAS.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/training-hero.jpeg')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-training.jpg')"></div>
       <div class="body"><div class="name">Training &amp; simulation.</div><p class="blurb">High-repetition operator training, target practice, certification programs. Train on what you fly.</p></div>
     </div>
   </div>
@@ -225,7 +225,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">04 / Foundation</span>Divisions<br/><span style="color:var(--stone)">How we deliver.</span></div>
     <div>
-      <h2>Four divisions.<br/>One platform.</h2>
+      <h2>Four Divisions.<br/>One Platform.</h2>
       <p class="lede">Powerus is one company speaking with one voice. Underneath that surface sits a vertically integrated operation — four divisions, four disciplines, one supply chain. Each division owns its function end-to-end. The brand is what the world sees; this is the engine that makes it true.</p>
     </div>
   </div>
@@ -334,7 +334,7 @@ add(`
   <div class="section-head">
     <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">04 / Foundation</span>U.S. Origin<br/><span style="color:var(--stone)">Built here. On purpose.</span></div>
     <div>
-      <h2>Built in the<br/>United States.</h2>
+      <h2>Built In The<br/>United States.</h2>
       <p class="lede" style="color:var(--dust)">This is not a marketing claim. It is a manufacturing posture, a supply-chain decision, and a national-security commitment. Powerus designs, manufactures, assembles, tests, and supports every airframe inside the United States. Every unit. Every variant. Every serial.</p>
     </div>
   </div>
@@ -411,7 +411,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">05 / Foundation</span>Voice<br/>&amp; Tone</div>
     <div>
-      <h2>How we sound.</h2>
+      <h2>How We Sound.</h2>
       <p class="lede">Confident. Declarative. Technical. Mission-driven. Short sentences. Numbers are facts. We never hedge. We never market. The product earns the noun.</p>
     </div>
   </div>
@@ -499,7 +499,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">06 / Identity</span>The Logo<br/>System</div>
     <div>
-      <h2>One mark.<br/>Three forms.</h2>
+      <h2>One Mark.<br/>Three Forms.</h2>
       <p class="lede">The Powerus identity is a system: full lockup, monogram, and wordmark. Each has a specific role and is never improvised at the application layer.</p>
     </div>
   </div>
@@ -589,7 +589,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">08 / Identity</span>Clear Space<br/>&amp; Misuse</div>
     <div>
-      <h2>Give it air.</h2>
+      <h2>Give It Air.</h2>
       <p class="lede">The clear space around the lockup is one full cap-height of the wordmark on every side. Never less. The mark commands authority because we let it.</p>
     </div>
   </div>
