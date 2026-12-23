@@ -33,7 +33,7 @@
     ['AIRFRAME · AUTONOMY · C2', 'LINKED'],
     ['SENSOR → EFFECTOR', 'ONLINE'],
     ['ORIGIN · ROCK HILL, SC', 'VERIFIED'],
-    ['BRAND OS · V2.0', 'READY']
+    ['BRAND OS · V3.0', 'READY']
   ];
 
   // Reticle ring ticks (every 10°, long every 30°)
@@ -68,7 +68,7 @@
     <div class="intro-corners"><i></i><i></i><i></i><i></i></div>
 
     <div class="intro-hud tl">[ POWERUS // BRAND OPERATING SYSTEM ]</div>
-    <div class="intro-hud tr">V2.0 · NOV 2026 · <b>POWERUS_BBL_001</b></div>
+    <div class="intro-hud tr">V3.0 · DEC 2026 · <b>POWERUS_BBL_001</b></div>
     <div class="intro-hud br">34.9249° N &nbsp; 81.0251° W<br/>ROCK HILL · SOUTH CAROLINA</div>
 
     <div class="intro-log">${LOG.map(([k, v]) =>

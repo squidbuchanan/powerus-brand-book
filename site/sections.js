@@ -16,7 +16,7 @@ add(`
   <div class="top-block">
     <div>
       <div class="mono mono-md" style="margin-bottom:18px;">[ POWERUS // BRAND OPERATING SYSTEM ]</div>
-      <div style="font-family:var(--sans); font-weight:600; font-size:10.5px; letter-spacing:0.22em; text-transform:uppercase; color:var(--graphite);">Internal Reference · V2.0 · November 2026</div>
+      <div style="font-family:var(--sans); font-weight:600; font-size:10.5px; letter-spacing:0.22em; text-transform:uppercase; color:var(--graphite);">Internal Reference · V3.0 · December 2026</div>
     </div>
     <div style="display:flex; align-items:flex-end; gap:32px;">
       <div class="meta" style="line-height:1.9; text-align:right;">
@@ -29,8 +29,8 @@ add(`
 
   <div class="word" style="letter-spacing: -0.05em; line-height: 0.9;" data-headline>
     <span class="line"><span class="line-ink">Powering</span><span class="redact" aria-hidden="true"></span></span><br/>
-    <span class="line"><span class="line-ink">the future</span><span class="redact" aria-hidden="true"></span></span><br/>
-    <span class="line"><span class="line-ink">of autonomy<span class="em">.</span></span><span class="redact" aria-hidden="true"></span></span>
+    <span class="line"><span class="line-ink">The Future</span><span class="redact" aria-hidden="true"></span></span><br/>
+    <span class="line"><span class="line-ink">Of Autonomy<span class="em">.</span></span><span class="redact" aria-hidden="true"></span></span>
   </div>
 
   <div class="bottom">
@@ -40,7 +40,7 @@ add(`
     </div>
     <div>
       <div class="stat-k">Version</div>
-      <div class="stat-v">2.0 · NOV 2026</div>
+      <div class="stat-v">3.0 · DEC 2026</div>
     </div>
     <div>
       <div class="stat-k">Custodian</div>
@@ -109,9 +109,10 @@ add(`
   <span class="page-num">PG <span>02</span><span class="of">/</span>21</span>
   <div class="eyebrow"><span class="bracket">[</span> 02 / Foundation / Manifesto · The Axioms <span class="bracket">]</span></div>
   <div class="manifesto">
-    Autonomy is not a product. It is a <span class="em">posture</span>.
+    Manifesto.
   </div>
-  <p style="color:var(--dust); max-width:60ch; margin-top:32px; font-size:15px; line-height:1.7;">Seven axioms. Strong opinions, not aspirational values. The standard the company is built to defend — quotable in a hearing, defensible in a press cycle, true today and true in fifty years. Every page that follows is downstream of these.</p>
+  <p class="manifesto-line">Autonomy is not a product. It is a <span style="color:var(--ember)">posture</span>.</p>
+  <p style="color:var(--mute); max-width:60ch; margin-top:32px; font-size:15px; line-height:1.7;">Seven axioms. Strong opinions, not aspirational values. The standard the company is built to defend — quotable in a hearing, defensible in a press cycle, true today and true in fifty years. Every page that follows is downstream of these.</p>
 
   <div class="axiom-list">
     <div class="axiom">
@@ -163,14 +164,14 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">03 / Foundation</span>Mission<br/>&amp; Verticals<br/><span style="color:var(--stone)">Where we operate.</span></div>
     <div>
-      <h2>The mission<br/>extends.</h2>
+      <h2>Mission.</h2>
       <p class="lede">Defense is the spine. But autonomy compounds anywhere a human life is at stake or a critical system is at the edge of failure. The brand follows the mission, not the sector.</p>
     </div>
   </div>
 
   <div class="vertical-grid">
     <div class="v-card feat">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/defense-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-defense.jpg')"></div>
       <div class="body">
         <div class="name">Defense &amp; ISR.</div>
         <p class="blurb">Intelligence, surveillance, reconnaissance, strike, force protection. The work that pays for the mission and proves the platform.</p>
@@ -178,37 +179,37 @@ add(`
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/fire-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-wildfire.jpg')"></div>
       <div class="body"><div class="name">Wildfire response.</div><p class="blurb">Autonomous detection, navigation, aerial suppression, night operations. Frontline saves, not aerial b-roll.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/agriculture-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-agriculture.jpg')"></div>
       <div class="body"><div class="name">Precision agriculture.</div><p class="blurb">High-payload crop spraying, field mapping, large-scale operations. Yield, water, livestock, across acreage no human can walk.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/maritime-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-maritime.jpg')"></div>
       <div class="body"><div class="name">Maritime operations.</div><p class="blurb">Autonomous vessels, drone-from-vessel, fleet conversion, persistent patrol. Aligned with Navy Project 33.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/search-rescue-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-emergency.jpg')"></div>
       <div class="body"><div class="name">Emergency response.</div><p class="blurb">Search &amp; rescue, disaster relief, medical delivery, medevac. When the weather closes and a human can't go in.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/logistics-hero.jpg')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-logistics.jpg')"></div>
       <div class="body"><div class="name">Logistics &amp; resupply.</div><p class="blurb">Heavy-lift delivery, point-to-point cargo, oil &amp; gas operations. Move what matters, where it's hardest.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/counter-uas-hero.png')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-counter-uas.jpg')"></div>
       <div class="body"><div class="name">Counter-UAS.</div><p class="blurb">Secure operations in contested environments. GPS-denied, EW-resistant, kinetic defeat of hostile UAS.</p></div>
     </div>
 
     <div class="v-card">
-      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/training-hero.jpeg')"></div>
+      <div class="placeholder ratio-16-9 img photo" style="background-image:url('assets/photo/v-training.jpg')"></div>
       <div class="body"><div class="name">Training &amp; simulation.</div><p class="blurb">High-repetition operator training, target practice, certification programs. Train on what you fly.</p></div>
     </div>
   </div>
@@ -223,9 +224,9 @@ add(`
 <section id="divisions" class="page">
   <span class="page-num">PG <span>04</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">04 / Foundation</span>Divisions<br/><span style="color:var(--stone)">How we deliver.</span></div>
+    <div class="meta"><span class="num" style="color:var(--ember)">04 / Foundation</span><span style="color:var(--stone)">How we deliver.</span></div>
     <div>
-      <h2>Four divisions.<br/>One platform.</h2>
+      <h2>Divisions.</h2>
       <p class="lede">Powerus is one company speaking with one voice. Underneath that surface sits a vertically integrated operation — four divisions, four disciplines, one supply chain. Each division owns its function end-to-end. The brand is what the world sees; this is the engine that makes it true.</p>
     </div>
   </div>
@@ -332,38 +333,38 @@ add(`
 <section id="origin" class="page dark">
   <span class="page-num">PG <span>04</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">04 / Foundation</span>U.S. Origin<br/><span style="color:var(--stone)">Built here. On purpose.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">04 / Foundation</span><span style="color:var(--stone)">Built here. On purpose.</span></div>
     <div>
-      <h2>Built in the<br/>United States.</h2>
-      <p class="lede" style="color:var(--dust)">This is not a marketing claim. It is a manufacturing posture, a supply-chain decision, and a national-security commitment. Powerus designs, manufactures, assembles, tests, and supports every airframe inside the United States. Every unit. Every variant. Every serial.</p>
+      <h2>U.S. Origin.</h2>
+      <p class="lede" style="color:var(--mute)">This is not a marketing claim. It is a manufacturing posture, a supply-chain decision, and a national-security commitment. Powerus designs, manufactures, assembles, tests, and supports every airframe inside the United States. Every unit. Every variant. Every serial.</p>
     </div>
   </div>
 
   <!-- Doctrine -->
   <div class="col-2" style="margin-top: 56px; gap: 64px;">
     <div>
-      <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.1</span> The doctrine</h3>
+      <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.1</span> The doctrine</h3>
       <div style="font-family: var(--display); font-size: 32px; font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: var(--bone); margin-top: 18px;">The aircraft fighting for American interests should be built by American hands, on American soil, from American parts.</div>
-      <p style="color: var(--dust); margin-top: 18px; max-width: 52ch;">When we say "Powering the future of autonomy," we mean a future where the country that depends on the aircraft also makes the aircraft. That's not nostalgia. It is supply-chain hardening, IP protection, and operational sovereignty in a single decision.</p>
+      <p style="color: var(--mute); margin-top: 18px; max-width: 52ch;">When we say "Powering the future of autonomy," we mean a future where the country that depends on the aircraft also makes the aircraft. That's not nostalgia. It is supply-chain hardening, IP protection, and operational sovereignty in a single decision.</p>
     </div>
     <div>
-      <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.2</span> What this gets the operator</h3>
+      <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.2</span> What this gets the operator</h3>
       <div style="display: grid; gap: 0; margin-top: 18px; border-top: 1px solid rgba(245,241,232,0.18);">
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(245,241,232,0.18); align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">01</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">No export holds, no cleared-supply delays.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">DoD-compatible, ITAR-aware from day one.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">No export holds, no cleared-supply delays.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">DoD-compatible, ITAR-aware from day one.</div></div>
         </div>
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(245,241,232,0.18); align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">02</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Firmware is ours, signed and sovereign.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">No foreign radios. No foreign flight stack. No phone-home.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Firmware is ours, signed and sovereign.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">No foreign radios. No foreign flight stack. No phone-home.</div></div>
         </div>
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(245,241,232,0.18); align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">03</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Replacement parts ship in days, not seasons.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">No Pacific transit, no customs lottery, no surprise tariff.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Replacement parts ship in days, not seasons.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">No Pacific transit, no customs lottery, no surprise tariff.</div></div>
         </div>
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">04</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Engineers fly to the field, not the factory.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">U.S. manufacturing means U.S. engineers in the same time zone as the operator.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Engineers fly to the field, not the factory.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">U.S. manufacturing means U.S. engineers in the same time zone as the operator.</div></div>
         </div>
       </div>
     </div>
@@ -371,7 +372,7 @@ add(`
 
   <!-- Cert chips -->
   <div style="margin-top: 64px;">
-    <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.3</span> Certification posture</h3>
+    <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.3</span> Certification posture</h3>
     <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);"><img class="cert-icon" src="assets/cert/us-flag.png" alt=""/>U.S. Manufactured</span>
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);"><img class="cert-icon" src="assets/cert/ndaa.png" alt=""/>NDAA Section 848</span>
@@ -381,15 +382,15 @@ add(`
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);">CMMC L2 (in audit)</span>
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);">ITAR-registered</span>
     </div>
-    <p style="color: var(--dust); font-size: 13px; margin-top: 16px; max-width: 80ch;">These chips appear on every spec sheet, every product slick, and every public-facing surface where origin is relevant. Order is fixed: U.S. Manufactured first, always.</p>
+    <p style="color: var(--mute); font-size: 13px; margin-top: 16px; max-width: 80ch;">These chips appear on every spec sheet, every product slick, and every public-facing surface where origin is relevant. Order is fixed: U.S. Manufactured first, always.</p>
   </div>
 
   <!-- Footprint -->
   <div style="margin-top: 64px;">
-    <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.4</span> Footprint</h3>
+    <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.4</span> Footprint</h3>
     <div style="margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: baseline;">
       <div style="font-family: var(--display); font-size: clamp(28px, 3.2vw, 44px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.1; color: var(--bone);">Manufactured in<br/><span style="color: var(--ember);">Rock Hill, South Carolina.</span></div>
-      <p style="color: var(--dust); font-size: 14px; line-height: 1.6; max-width: 52ch; padding-top: 8px;">Every Powerus serial number traces back through a U.S. supply chain to a final-assembly line in Rock Hill. The provenance is auditable, end to end.</p>
+      <p style="color: var(--mute); font-size: 14px; line-height: 1.6; max-width: 52ch; padding-top: 8px;">Every Powerus serial number traces back through a U.S. supply chain to a final-assembly line in Rock Hill. The provenance is auditable, end to end.</p>
     </div>
   </div>
 
@@ -411,7 +412,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">05 / Foundation</span>Voice<br/>&amp; Tone</div>
     <div>
-      <h2>How we sound.</h2>
+      <h2>Voice.</h2>
       <p class="lede">Confident. Declarative. Technical. Mission-driven. Short sentences. Numbers are facts. We never hedge. We never market. The product earns the noun.</p>
     </div>
   </div>
@@ -499,7 +500,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">06 / Identity</span>The Logo<br/>System</div>
     <div>
-      <h2>One mark.<br/>Three forms.</h2>
+      <h2>Logo.</h2>
       <p class="lede">The Powerus identity is a system: full lockup, monogram, and wordmark. Each has a specific role and is never improvised at the application layer.</p>
     </div>
   </div>
@@ -543,10 +544,10 @@ add(`
 <section id="monogram" class="page dark">
   <span class="page-num">PG <span>07</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">07 / Identity</span>The Monogram<br/><span style="color:var(--stone)">Used alone, with weight.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">07 / Identity</span><span style="color:var(--stone)">Used alone, with weight.</span></div>
     <div>
-      <h2 style="color:var(--bone)">Standalone.<br/>Stoic.</h2>
-      <p class="lede" style="color:var(--dust)">The Powerus mark, alone, is a signature gesture. Used at oversize on covers, end-cards, and merch when the brand is already established in the moment.</p>
+      <h2 style="color:var(--bone)">Monogram.</h2>
+      <p class="lede" style="color:var(--mute)">The Powerus mark, alone, is a signature gesture. Used at oversize on covers, end-cards, and merch when the brand is already established in the moment.</p>
     </div>
   </div>
 
@@ -566,14 +567,14 @@ add(`
     </div>
     <div>
       <h3 style="color:var(--bone)"><span class="num" style="color:var(--ember)">06.1</span> When to use the monogram alone</h3>
-      <p style="color:var(--dust)">The monogram is a closing gesture, not an opening one. Use it where the audience has already been introduced to the brand within the surface (e.g. video end-card after a lockup intro, app icon, page corner watermark, oversize merch hit).</p>
+      <p style="color:var(--mute)">The monogram is a closing gesture, not an opening one. Use it where the audience has already been introduced to the brand within the surface (e.g. video end-card after a lockup intro, app icon, page corner watermark, oversize merch hit).</p>
 
       <h3 style="color:var(--bone); margin-top:32px;"><span class="num" style="color:var(--ember)">06.2</span> Preferred surfaces</h3>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>VIDEO END-CARD</span><span style="color:var(--bone)">FULL-BLEED · 60% AREA</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>APP / FAVICON</span><span style="color:var(--bone)">SQUARE TILE</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>MERCH · CHEST HIT</span><span style="color:var(--bone)">EMBROIDERED · 70 MM</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>MERCH · BACK PRINT</span><span style="color:var(--bone)">SCREENPRINT · 280 MM</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>VEHICLE / CRATE</span><span style="color:var(--bone)">STENCIL · 200 MM MIN</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>VIDEO END-CARD</span><span style="color:var(--bone)">FULL-BLEED · 60% AREA</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>APP / FAVICON</span><span style="color:var(--bone)">SQUARE TILE</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>MERCH · CHEST HIT</span><span style="color:var(--bone)">EMBROIDERED · 70 MM</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>MERCH · BACK PRINT</span><span style="color:var(--bone)">SCREENPRINT · 280 MM</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>VEHICLE / CRATE</span><span style="color:var(--bone)">STENCIL · 200 MM MIN</span></div>
     </div>
   </div>
 </section>
@@ -589,7 +590,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">08 / Identity</span>Clear Space<br/>&amp; Misuse</div>
     <div>
-      <h2>Give it air.</h2>
+      <h2>Clear Space.</h2>
       <p class="lede">The clear space around the lockup is one full cap-height of the wordmark on every side. Never less. The mark commands authority because we let it.</p>
     </div>
   </div>

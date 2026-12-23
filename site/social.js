@@ -57,7 +57,7 @@
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">22 / Application</span>Social<br/>System<br/><span style="color:var(--stone)">${SERIES.length} series · ${total} posts.</span></div>
     <div>
-      <h2>Built for<br/>the feed.</h2>
+      <h2>Social.</h2>
       <p class="lede">Seven post series for Powerus channels. Each one is a repeatable layout, not a one-off: swap the photo, the readouts, and the line, and the system holds. Every post is 1080 × 1350.</p>
     </div>
   </div>
