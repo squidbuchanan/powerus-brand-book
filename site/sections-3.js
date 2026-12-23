@@ -21,9 +21,9 @@
 <section id="motion-graphics" class="page dark">
   <span class="page-num">PG <span>19</span><span class="of">/</span>22</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">19 / Motion</span>Motion<br/>Graphics<br/><span style="color:var(--stone)">Radar &amp; HUD modules.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">19 / Motion</span><span style="color:var(--stone)">Radar &amp; HUD modules.</span></div>
     <div>
-      <h2 style="color:var(--bone);">Instruments,<br/>Not Animations.</h2>
+      <h2 style="color:var(--bone);">Motion Graphics.</h2>
       <p class="lede" style="color:var(--mute);">A motion-graphics library built for the Guardian-1 Interceptor product page. Four radar/HUD modules, each tied to a specific stage of engagement: track, sweep, lock, swarm. They share one rule: every pixel is on screen because something is being measured. None of them are decorative. None of them push, parallax, or breathe.</p>
     </div>
   </div>

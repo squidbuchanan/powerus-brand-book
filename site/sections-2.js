@@ -8,9 +8,9 @@ add(`
 <section id="color" class="page">
   <span class="page-num">PG <span>09</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">09 / System</span>Color<br/><span style="color:var(--stone)">Two surfaces. One signal. Earth in photography.</span></div>
+    <div class="meta"><span class="num" style="color:var(--ember)">09 / System</span><span style="color:var(--stone)">Two surfaces. One signal. Earth in photography.</span></div>
     <div>
-      <h2>Mostly Nothing.<br/>Then A Flare.</h2>
+      <h2>Color.</h2>
       <p class="lede">The Powerus palette is intentionally restrained. Bone and char carry 95% of every surface. Ember is a signal — used at less than 5% of any composition, exclusively for live states, key callouts, and rare brand moments. Color in the brand comes through photography, not UI.</p>
     </div>
   </div>
@@ -64,9 +64,9 @@ add(`
 <section id="typography" class="page">
   <span class="page-num">PG <span>10</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num">10 / System</span>Typography<br/><span style="color:var(--stone)">Tektur. Manrope. JetBrains Mono.</span></div>
+    <div class="meta"><span class="num">10 / System</span><span style="color:var(--stone)">Tektur. Manrope. JetBrains Mono.</span></div>
     <div>
-      <h2>Tektur Leads.<br/>Manrope Explains.</h2>
+      <h2>Typography.</h2>
       <p class="lede">Tektur Custom sets the main headline and the section headlines, and nothing else. Manrope carries sub-heads, item names, body copy, and large numerals. JetBrains Mono carries labels, readouts, and buttons. Three voices, each with one job.</p>
     </div>
   </div>
@@ -80,8 +80,8 @@ add(`
   <h3 style="margin-top:64px;"><span class="num">09.1</span> The scale</h3>
   <div class="type-scale">
     <div class="type-row"><div class="meta">Display / D1</div><div class="specimen t-display">Autonomy</div><div class="specs">Tektur 400<br/>96+ / 1.0 / 0<br/>Main headline</div></div>
-    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">The Mission Extends.</div><div class="specs">Tektur 400<br/>64 / 1.0 / -0.035em<br/>Section headlines</div></div>
-    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Counter-Drone Interceptor</div><div class="specs">Tektur 400<br/>44 / 1.05 / -0.035em<br/>Section headlines, small screens</div></div>
+    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">Mission.</div><div class="specs">Tektur 400<br/>64 / 1.0 / -0.035em<br/>Section headlines</div></div>
+    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Image Bank.</div><div class="specs">Tektur 400<br/>44 / 1.05 / -0.035em<br/>Section headlines, small screens</div></div>
     <div class="type-row"><div class="meta">Sub-head / H3</div><div class="specimen t-h3">Built American. Shipped quiet.</div><div class="specs">Manrope 400<br/>28 / 32 / -0.02em<br/>Block titles</div></div>
     <div class="type-row"><div class="meta">Numeral / N1</div><div class="specimen t-num">340</div><div class="specs">Manrope 400<br/>64 / 1.0 / -0.04em<br/>Callout stats</div></div>
     <div class="type-row"><div class="meta">Lede / L1</div><div class="specimen t-lede">Fully autonomous flight and intercept, with onboard seekers and computing.</div><div class="specs">Manrope 400<br/>22 / 31 / -0.01em<br/>Intros</div></div>
@@ -93,7 +93,7 @@ add(`
   <div class="col-3" style="margin-top:48px;">
     <div>
       <h3><span class="num">09.2</span> Setting Tektur</h3>
-      <p>One weight, 400. Capitalize Every Word when a headline runs longer than one. Tracking is 0 on hero words and -0.035em on headlines. Leading is 1.0. Wrap by hand and never leave a single short word alone on its own line.</p>
+      <p>One weight, 400. Section headlines are one word where possible and never more than two, with each word capitalized. The detail goes in the line below. Tracking is 0 on hero words and -0.035em on headlines. Leading is 1.0.</p>
       <p>Tektur is only for the main headline and section headlines. Sub-heads, card titles, product names in lists, body copy, labels, and stats are never set in it. A product name takes Tektur only when it is the main headline of its page or slick.</p>
     </div>
     <div>
@@ -123,7 +123,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">11 / System</span>Grid<br/>&amp; Layout</div>
     <div>
-      <h2>Engineered<br/>Composition.</h2>
+      <h2>Grid.</h2>
       <p class="lede">The page grid is visible. Hairline columns run margin to margin, horizontal rules mark every section, and content sits in the cells between them. A faint 48px square grid sits behind it all.</p>
     </div>
   </div>
@@ -170,9 +170,9 @@ add(`
 <section id="icons" class="page">
   <span class="page-num">PG <span>12</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">12 / System</span>Iconography</div>
+    <div class="meta"><span class="num" style="color:var(--ember)">12 / System</span></div>
     <div>
-      <h2>Drawn Like<br/>Diagrams.</h2>
+      <h2>Iconography.</h2>
       <p class="lede">Icons are technical, not decorative. Single-weight 1.5px strokes on a 24px grid. Open terminals. No fills. They read like field manual schematics, not app store glyphs.</p>
     </div>
   </div>
@@ -218,7 +218,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">13 / Photography</span>Photography<br/>Principles</div>
     <div>
-      <h2>Story Before<br/>Spec Sheet.</h2>
+      <h2>Photography.</h2>
       <p class="lede">Photography is where the warmth lives. Every image tells the story of an outcome — a defended border, a contained burn, a yield brought in — not a product on a stand. The brand is muted so the world can be vivid.</p>
     </div>
   </div>
@@ -293,9 +293,9 @@ add(`
 <section id="shot-lists" class="page">
   <span class="page-num">PG <span>14</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">14 / Photography</span>Shot Lists<br/><span style="color:var(--stone)">Per vertical · per shoot.</span></div>
+    <div class="meta"><span class="num" style="color:var(--ember)">14 / Photography</span><span style="color:var(--stone)">Per vertical · per shoot.</span></div>
     <div>
-      <h2>What We<br/>Always Get.</h2>
+      <h2>Shot Lists.</h2>
       <p class="lede">Every shoot returns these frames at minimum. They form the spine of the image library and guarantee the brand is operable across web, social, and sales surfaces without staged b-roll.</p>
     </div>
   </div>
@@ -333,7 +333,7 @@ add(`
   <div class="section-head">
     <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--ember)">15 / Photography</span>Photo Grade<br/>&amp; LUT recipe</div>
     <div>
-      <h2 style="color:var(--bone)">The Powerus<br/>Look.</h2>
+      <h2 style="color:var(--bone)">Photo Grade.</h2>
       <p class="lede" style="color:var(--mute)">A defined post-processing recipe applied to every published image. Lifted shadows, rolled-off highlights, desaturated greens and cyans, warm ochre tilt in midtones. Anyone shooting for Powerus calibrates to this curve.</p>
     </div>
   </div>
@@ -615,9 +615,9 @@ add(`
 <section id="video-principles" class="page">
   <span class="page-num">PG <span>16</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">16 / Video</span>Video<br/>Principles</div>
+    <div class="meta"><span class="num" style="color:var(--ember)">16 / Video</span></div>
     <div>
-      <h2>Cinema, Not<br/>Commercial.</h2>
+      <h2>Video Principles.</h2>
       <p class="lede">Powerus video is field documentary with theatrical pacing. We hold shots until they finish breathing. Sound carries weight. Type is sparse and mono. Music is restrained. The mission tells the story; we get out of its way.</p>
     </div>
   </div>
@@ -749,9 +749,9 @@ add(`
 <section id="video-templates" class="page">
   <span class="page-num">PG <span>17</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">17 / Video</span>Video<br/>Templates</div>
+    <div class="meta"><span class="num" style="color:var(--ember)">17 / Video</span></div>
     <div>
-      <h2>Five Formats.<br/>One Library.</h2>
+      <h2>Video Templates.</h2>
       <p class="lede">Every Powerus film fits one of five templates. Each carries a fixed beat structure, runtime, and end-card. Editors do not improvise format; they fill it.</p>
     </div>
   </div>
@@ -848,7 +848,7 @@ add(`
   <div class="section-head">
     <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">18 / Motion</span>Motion<br/>Principles<br/><span style="color:var(--stone)">Mechanical. Intentional.</span></div>
     <div>
-      <h2 style="color:var(--bone);">How The Brand<br/>Moves.</h2>
+      <h2 style="color:var(--bone);">Motion.</h2>
       <p class="lede" style="color:var(--mute);">Three signature behaviors. Every Powerus surface — film, app, deck, web — uses these and only these. Motion in our system behaves like instrumentation, not animation. Things deploy, latch, and read out. They don't perform.</p>
     </div>
   </div>
@@ -935,7 +935,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">19 / Application</span>Web<br/>Components</div>
     <div>
-      <h2>Built Like<br/>The Slicks.</h2>
+      <h2>Components.</h2>
       <p class="lede">The web and the slicks share one layout language: Tektur headlines, visible hairline grid, monospace labels, restrained motion. These are the canonical building blocks.</p>
     </div>
   </div>
@@ -1006,7 +1006,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">20 / Application</span>Asset<br/>Library<br/><span style="color:var(--stone)">Take what you need.</span></div>
     <div>
-      <h2>Take It.<br/>Use It Right.</h2>
+      <h2>Downloads.</h2>
       <p class="lede">Logos, icons, certifications, and tokens — pulled directly from this document. Product photography and cutouts live in the Image Bank. Every file is the canonical version. If a partner or vendor needs something, send them this page; if they need more, they don't have it for a reason.</p>
     </div>
   </div>
@@ -1108,9 +1108,9 @@ add(`
 <section id="collateral" class="page">
   <span class="page-num">PG <span>21</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">21 / Application</span>Collateral</div>
+    <div class="meta"><span class="num" style="color:var(--ember)">21 / Application</span></div>
     <div>
-      <h2>The Brand,<br/>Applied.</h2>
+      <h2>Collateral.</h2>
       <p class="lede">Sales sheets, decks, applied surfaces — every output inherits the same composition language: utility chrome at the edges, a single dominant idea in the center, and copy that earns its space.</p>
     </div>
   </div>
@@ -1149,9 +1149,9 @@ add(`
 <section id="image-bank" class="page">
   <span class="page-num">PG <span>16</span><span class="of">/</span>24</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">16 / Photography</span>Image<br/>Bank<br/><span style="color:var(--stone)">By product.</span></div>
+    <div class="meta"><span class="num" style="color:var(--ember)">16 / Photography</span><span style="color:var(--stone)">By product.</span></div>
     <div>
-      <h2>Every Product.<br/>Ready To Use.</h2>
+      <h2>Image Bank.</h2>
       <p class="lede">Approved photography and transparent cutouts for every Powerus product, synced with the new power.us. Files tagged New are on the new site. Filter by product or type, click any frame to download the full-resolution file, or grab a whole product at once.</p>
     </div>
   </div>

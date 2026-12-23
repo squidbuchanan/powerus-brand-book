@@ -109,8 +109,9 @@ add(`
   <span class="page-num">PG <span>02</span><span class="of">/</span>21</span>
   <div class="eyebrow"><span class="bracket">[</span> 02 / Foundation / Manifesto · The Axioms <span class="bracket">]</span></div>
   <div class="manifesto">
-    Autonomy Is Not A Product. It Is A <span class="em">Posture</span>.
+    Manifesto.
   </div>
+  <p class="manifesto-line">Autonomy is not a product. It is a <span style="color:var(--ember)">posture</span>.</p>
   <p style="color:var(--mute); max-width:60ch; margin-top:32px; font-size:15px; line-height:1.7;">Seven axioms. Strong opinions, not aspirational values. The standard the company is built to defend — quotable in a hearing, defensible in a press cycle, true today and true in fifty years. Every page that follows is downstream of these.</p>
 
   <div class="axiom-list">
@@ -163,7 +164,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">03 / Foundation</span>Mission<br/>&amp; Verticals<br/><span style="color:var(--stone)">Where we operate.</span></div>
     <div>
-      <h2>The Mission<br/>Extends.</h2>
+      <h2>Mission.</h2>
       <p class="lede">Defense is the spine. But autonomy compounds anywhere a human life is at stake or a critical system is at the edge of failure. The brand follows the mission, not the sector.</p>
     </div>
   </div>
@@ -223,9 +224,9 @@ add(`
 <section id="divisions" class="page">
   <span class="page-num">PG <span>04</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">04 / Foundation</span>Divisions<br/><span style="color:var(--stone)">How we deliver.</span></div>
+    <div class="meta"><span class="num" style="color:var(--ember)">04 / Foundation</span><span style="color:var(--stone)">How we deliver.</span></div>
     <div>
-      <h2>Four Divisions.<br/>One Platform.</h2>
+      <h2>Divisions.</h2>
       <p class="lede">Powerus is one company speaking with one voice. Underneath that surface sits a vertically integrated operation — four divisions, four disciplines, one supply chain. Each division owns its function end-to-end. The brand is what the world sees; this is the engine that makes it true.</p>
     </div>
   </div>
@@ -332,9 +333,9 @@ add(`
 <section id="origin" class="page dark">
   <span class="page-num">PG <span>04</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">04 / Foundation</span>U.S. Origin<br/><span style="color:var(--stone)">Built here. On purpose.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">04 / Foundation</span><span style="color:var(--stone)">Built here. On purpose.</span></div>
     <div>
-      <h2>Built In The<br/>United States.</h2>
+      <h2>U.S. Origin.</h2>
       <p class="lede" style="color:var(--mute)">This is not a marketing claim. It is a manufacturing posture, a supply-chain decision, and a national-security commitment. Powerus designs, manufactures, assembles, tests, and supports every airframe inside the United States. Every unit. Every variant. Every serial.</p>
     </div>
   </div>
@@ -411,7 +412,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">05 / Foundation</span>Voice<br/>&amp; Tone</div>
     <div>
-      <h2>How We Sound.</h2>
+      <h2>Voice.</h2>
       <p class="lede">Confident. Declarative. Technical. Mission-driven. Short sentences. Numbers are facts. We never hedge. We never market. The product earns the noun.</p>
     </div>
   </div>
@@ -499,7 +500,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">06 / Identity</span>The Logo<br/>System</div>
     <div>
-      <h2>One Mark.<br/>Three Forms.</h2>
+      <h2>Logo.</h2>
       <p class="lede">The Powerus identity is a system: full lockup, monogram, and wordmark. Each has a specific role and is never improvised at the application layer.</p>
     </div>
   </div>
@@ -543,9 +544,9 @@ add(`
 <section id="monogram" class="page dark">
   <span class="page-num">PG <span>07</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">07 / Identity</span>The Monogram<br/><span style="color:var(--stone)">Used alone, with weight.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">07 / Identity</span><span style="color:var(--stone)">Used alone, with weight.</span></div>
     <div>
-      <h2 style="color:var(--bone)">Standalone.<br/>Stoic.</h2>
+      <h2 style="color:var(--bone)">Monogram.</h2>
       <p class="lede" style="color:var(--mute)">The Powerus mark, alone, is a signature gesture. Used at oversize on covers, end-cards, and merch when the brand is already established in the moment.</p>
     </div>
   </div>
@@ -589,7 +590,7 @@ add(`
   <div class="section-head">
     <div class="meta"><span class="num" style="color:var(--ember)">08 / Identity</span>Clear Space<br/>&amp; Misuse</div>
     <div>
-      <h2>Give It Air.</h2>
+      <h2>Clear Space.</h2>
       <p class="lede">The clear space around the lockup is one full cap-height of the wordmark on every side. Never less. The mark commands authority because we let it.</p>
     </div>
   </div>
