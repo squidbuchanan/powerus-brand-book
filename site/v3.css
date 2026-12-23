@@ -200,3 +200,24 @@ section.page.dark .section-head .meta .num, section.page.dark h3 .num { color: v
    Labels that used to be ember take this colour instead. */
 :root { --accent-text: var(--graphite); }
 section.page.dark, .card.dark, .intro-log, .sp-view, .merch-tile.tee, .v-card.feat .num { --accent-text: var(--mute); }
+
+/* ── Page grid (page-grid.js) ──────────────────────────────────────
+   Wide columns and section rules, as on power.us. Replaces the 48px
+   square grid. */
+:root { --pg-line: rgba(22, 22, 22, 0.1); }
+section.page.dark { --pg-line: rgba(255, 255, 255, 0.077); }
+body, .cover, section.page.dark { background-image: none; }
+.cover { animation: none; }
+section.page { isolation: isolate; border-bottom-color: var(--pg-line) !important; }
+html.sp-lock section.page { isolation: auto; } /* the full-screen post viewer sits above the page */
+.pg-grid { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.pg-grid i { position: absolute; display: block; background: var(--pg-line); }
+.pg-grid .v { width: 1px; }
+.pg-grid .h { left: 0; right: 0; height: 1px; }
+.pg-grid .in { opacity: 0; transition: transform 550ms cubic-bezier(.16, 1, .3, 1), opacity 350ms linear; }
+.pg-grid .v.in { transform: translateX(40px); }
+.pg-grid .h.in { transform: translateY(40px); }
+.grid-on > .pg-grid .in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .pg-grid .in { transition: none; } }
+.page-num { right: calc(var(--pad) + 12px) !important; } /* inside the frame line */
+.index-grid .item .pg { padding-right: 12px; }

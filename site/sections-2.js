@@ -125,7 +125,7 @@ add(`
     <div class="meta"><span class="num" style="color:var(--accent-text)">11 / System</span>Grid<br/>&amp; Layout</div>
     <div>
       <h2>Grid</h2>
-      <p class="lede">The page grid is visible. Hairline columns run margin to margin, horizontal rules mark every section, and content sits in the cells between them. A faint 48px square grid sits behind it all.</p>
+      <p class="lede">The page grid is visible. Hairline columns run margin to margin, horizontal rules mark every section, and content sits in the cells between them.</p>
     </div>
   </div>
 
@@ -142,12 +142,12 @@ add(`
 
   <div class="col-3" style="margin-top:48px;">
     <div>
-      <h3><span class="num" style="color:var(--accent-text)">10.1</span> Square substrate</h3>
-      <p>48 × 48 px grid at 2–3% of the ink color, on bone and on dark surfaces. Always present, never dominant.</p>
+      <h3><span class="num" style="color:var(--accent-text)">10.1</span> Page columns</h3>
+      <p>Columns about 142 px wide, from margin to margin. The outer two frame the page and run its full height. Rows sit in the open space between content, on a 112 px rhythm. Phones show the frame and section rules only.</p>
     </div>
     <div>
       <h3><span class="num" style="color:var(--accent-text)">10.2</span> Hairline rules</h3>
-      <p>1px, char at 14% on bone or white at 8% on dark. Every line ends on another line. Lines never run through text, photos, or cards. Never thicker. Never colored.</p>
+      <p>1px, char at 10% on bone or white at 8% on dark. Every line ends on another line. Lines never run through text, photos, or cards. Never thicker. Never colored.</p>
     </div>
     <div>
       <h3><span class="num" style="color:var(--accent-text)">10.3</span> Callout cells</h3>
