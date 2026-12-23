@@ -8,14 +8,14 @@ add(`
 <section id="color" class="page">
   <span class="page-num">PG <span>09</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">09 / System</span><span style="color:var(--stone)">Two surfaces. One signal. Earth in photography.</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">09 / System</span><span style="color:var(--stone)">Two surfaces. One signal. Earth in photography.</span></div>
     <div>
       <h2>Color</h2>
       <p class="lede">The Powerus palette is intentionally restrained. Bone and char carry 95% of every surface. Ember is a signal — used at less than 5% of any composition, exclusively for live states, key callouts, and rare brand moments. Color in the brand comes through photography, not UI.</p>
     </div>
   </div>
 
-  <h3><span class="num" style="color:var(--ember)">08.1</span> Core palette · brand surfaces</h3>
+  <h3><span class="num" style="color:var(--accent-text)">08.1</span> Core palette · brand surfaces</h3>
   <div class="palette">
     <div class="swatch bone"><div class="role">Primary surface</div><div><div class="name">Bone</div><div class="codes">#FDFAF3<br/>R253 G250 B243<br/>OKLCH 99% 0.010 89</div></div></div>
     <div class="swatch char"><div class="role">Primary ink</div><div><div class="name">Char</div><div class="codes">#161616<br/>R22 G22 B22<br/>OKLCH 16% 0 0</div></div></div>
@@ -23,7 +23,7 @@ add(`
     <div class="swatch stone"><div class="role">Tertiary / meta</div><div><div class="name">Stone</div><div class="codes">#9A938A<br/>R154 G147 B138<br/>OKLCH 64% 0.014 80</div></div></div>
   </div>
 
-  <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">08.2</span> Signal — Ember</h3>
+  <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">08.2</span> Signal — Ember</h3>
   <div class="col-2" style="align-items:start;">
     <div class="palette" style="grid-template-columns:1fr;">
       <div class="swatch ember" style="aspect-ratio:1.6/1; padding:32px;"><div class="role">Signal · Reserved</div><div><div class="name">Ember</div><div class="codes">#FF6200<br/>R255 G98 B0<br/>OKLCH 67% 0.21 42</div></div></div>
@@ -35,7 +35,7 @@ add(`
     </div>
   </div>
 
-  <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">08.3</span> Earth tones · photography only</h3>
+  <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">08.3</span> Earth tones · photography only</h3>
   <p style="color:var(--graphite); margin-bottom:18px;">These hues exist to describe the Powerus look in photography and video — they are not used as UI fills, type colors, or brand surfaces. They are pulled from the field, not painted onto the brand.</p>
   <div class="palette">
     <div class="swatch clay"><div class="role">Earth · skin / soil</div><div><div class="name">Clay</div><div class="codes">#A8806A · OKLCH 60% 0.06 50</div></div></div>
@@ -44,14 +44,14 @@ add(`
     <div class="swatch basalt"><div class="role">Earth · shadow</div><div><div class="name">Basalt</div><div class="codes">#2B2925 · OKLCH 22% 0.005 60</div></div></div>
   </div>
 
-  <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">08.4</span> Surface budget — every page, every screen</h3>
+  <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">08.4</span> Surface budget — every page, every screen</h3>
   <div class="usage-bar">
     <div class="u-bone">BONE · 60%</div>
     <div class="u-char">CHAR · 25%</div>
     <div class="u-stone">STONE · 10%</div>
     <div class="u-ember">5%</div>
   </div>
-  <p style="margin-top:14px; color:var(--graphite); font-size:14px;">On the web, dark pages sit on #121211 with panels at #1E1E1D, text is bone, and secondary text is #B4B4B4. Selected states and primary buttons are bone, not ember.</p>
+  <p style="margin-top:14px; color:var(--graphite); font-size:14px;">On the web, dark pages sit on #121211 with panels at #1E1E1D, text is bone, and secondary text is #B4B4B4. Selected states and primary buttons are bone, not ember. Never set text in ember; it is for marks, icon accents, and diagram lines only.</p>
   <p style="margin-top:14px; color:var(--graphite); font-size:14px;">If you exceed 5% Ember on a surface, you are using it wrong. Pull it back. Let the photography carry the warmth.</p>
 </section>
 `);
@@ -121,7 +121,7 @@ add(`
 <section id="grid" class="page">
   <span class="page-num">PG <span>11</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">11 / System</span>Grid<br/>&amp; Layout</div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">11 / System</span>Grid<br/>&amp; Layout</div>
     <div>
       <h2>Grid</h2>
       <p class="lede">The page grid is visible. Hairline columns run margin to margin, horizontal rules mark every section, and content sits in the cells between them. A faint 48px square grid sits behind it all.</p>
@@ -141,20 +141,20 @@ add(`
 
   <div class="col-3" style="margin-top:48px;">
     <div>
-      <h3><span class="num" style="color:var(--ember)">10.1</span> Square substrate</h3>
+      <h3><span class="num" style="color:var(--accent-text)">10.1</span> Square substrate</h3>
       <p>48 × 48 px grid at 2–3% of the ink color, on bone and on dark surfaces. Always present, never dominant.</p>
     </div>
     <div>
-      <h3><span class="num" style="color:var(--ember)">10.2</span> Hairline rules</h3>
+      <h3><span class="num" style="color:var(--accent-text)">10.2</span> Hairline rules</h3>
       <p>1px, char at 14% on bone or white at 8% on dark. Every line ends on another line. Lines never run through text, photos, or cards. Never thicker. Never colored.</p>
     </div>
     <div>
-      <h3><span class="num" style="color:var(--ember)">10.3</span> Callout cells</h3>
+      <h3><span class="num" style="color:var(--accent-text)">10.3</span> Callout cells</h3>
       <p>One stat per grid cell. Mono label with the unit above, large Manrope numeral below, both centered. Four callouts per product, no more.</p>
     </div>
   </div>
 
-  <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">10.4</span> The slick layout — canonical pattern</h3>
+  <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">10.4</span> The slick layout — canonical pattern</h3>
   <p style="color:var(--graphite); margin-bottom:18px; max-width:none;">All single-product collateral inherits this composition: lockup and status line across the top, product name as the main headline in Tektur, with its class in corner brackets, a two-line summary, the cutout centered between four callout stats, four feature cells with line icons, then availability, price, contact, and square certification chips. Hairlines divide every cell. Ember appears only on a video link.</p>
   <div class="placeholder" style="max-width:520px; aspect-ratio: 1632/2112;">
     <img src="assets/refs/slick-matrix-7i.png" alt="Matrix 7i product slick" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;"/>
@@ -170,14 +170,14 @@ add(`
 <section id="icons" class="page">
   <span class="page-num">PG <span>12</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">12 / System</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">12 / System</span></div>
     <div>
       <h2>Iconography</h2>
       <p class="lede">Icons are technical, not decorative. Single-weight 1.5px strokes on a 24px grid. Open terminals. No fills. They read like field manual schematics, not app store glyphs.</p>
     </div>
   </div>
 
-  <h3><span class="num" style="color:var(--ember)">11.1</span> Mission set</h3>
+  <h3><span class="num" style="color:var(--accent-text)">11.1</span> Mission set</h3>
   <div class="icon-row">
     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2.5l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10v-6l8-3z"/><path d="M12 8v8"/><path d="M8 12h8"/></svg><span class="lbl">Defense</span></div>
     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21c-3.5 0-6-2.5-6-5.5 0-2 1-3.5 2.5-5C9 11 9 9.5 8.5 8 11 9 12 11 12 13c0-1.5.5-3 1.5-4.5C15 11 17 13 17 15.5c0 3-2.5 5.5-5 5.5z"/><path d="M12 17c-1.2 0-2-.8-2-2 0-.8.4-1.4 1-2 .2.6.4 1 1 1.2.5-.4.7-1 .8-1.7.7.5 1.2 1.3 1.2 2.3 0 1.3-.8 2.2-2 2.2z"/></svg><span class="lbl">Wildfire</span></div>
@@ -186,7 +186,7 @@ add(`
     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 4v3"/><path d="M12 17v3"/><path d="M4 12h3"/><path d="M17 12h3"/></svg><span class="lbl">Search &amp; rescue</span></div>
   </div>
 
-  <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">11.2</span> System set</h3>
+  <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">11.2</span> System set</h3>
   <div class="icon-row">
     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg><span class="lbl">Target</span></div>
     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12l9-9 9 9-9 9z"/><path d="M3 12h18M12 3v18"/></svg><span class="lbl">Compass</span></div>
@@ -197,7 +197,7 @@ add(`
   </div>
 
   <div style="margin-top:48px;">
-    <h3><span class="num" style="color:var(--ember)">11.3</span> Construction</h3>
+    <h3><span class="num" style="color:var(--accent-text)">11.3</span> Construction</h3>
     <div class="data-readout"><span>GRID</span><span>24 × 24 PX</span></div>
     <div class="data-readout"><span>STROKE</span><span>1.5 PX</span></div>
     <div class="data-readout"><span>CORNERS</span><span>SQUARE OR 1 PX</span></div>
@@ -216,7 +216,7 @@ add(`
 <section id="photo-principles" class="page">
   <span class="page-num">PG <span>13</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">13 / Photography</span>Photography<br/>Principles</div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">13 / Photography</span>Photography<br/>Principles</div>
     <div>
       <h2>Photography</h2>
       <p class="lede">Photography is where the warmth lives. Every image tells the story of an outcome — a defended border, a contained burn, a yield brought in — not a product on a stand. The brand is muted so the world can be vivid.</p>
@@ -293,14 +293,14 @@ add(`
 <section id="shot-lists" class="page">
   <span class="page-num">PG <span>14</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">14 / Photography</span><span style="color:var(--stone)">Per vertical · per shoot.</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">14 / Photography</span><span style="color:var(--stone)">Per vertical · per shoot.</span></div>
     <div>
       <h2>Shot Lists</h2>
       <p class="lede">Every shoot returns these frames at minimum. They form the spine of the image library and guarantee the brand is operable across web, social, and sales surfaces without staged b-roll.</p>
     </div>
   </div>
 
-  <h3><span class="num" style="color:var(--ember)">13.1</span> Defense — frontline ISR / counter-UAS</h3>
+  <h3><span class="num" style="color:var(--accent-text)">13.1</span> Defense — frontline ISR / counter-UAS</h3>
   <div class="shot-list">
     <div class="shot-row"><div class="n">D-01</div><div><div class="nm">Operator silhouette, ridge.</div></div><div class="desc">Backlit single figure at horizon, terrain dominant. Dawn or dusk. No platform visible.</div><div class="lens">35mm · f/4 · 1/500</div></div>
     <div class="shot-row"><div class="n">D-02</div><div><div class="nm">Hands on platform, fold.</div></div><div class="desc">Tight on grip — hands deploying or stowing the system. Focus on tactility, materials.</div><div class="lens">50mm · f/2.8 · 1/250</div></div>
@@ -309,7 +309,7 @@ add(`
     <div class="shot-row"><div class="n">D-05</div><div><div class="nm">Convoy at distance.</div></div><div class="desc">Vehicles moving through terrain, dust trail. Platforms airborne above as small specks.</div><div class="lens">200mm · f/5.6 · 1/1000</div></div>
   </div>
 
-  <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">13.2</span> Wildfire — suppression &amp; ISR</h3>
+  <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">13.2</span> Wildfire — suppression &amp; ISR</h3>
   <div class="shot-list">
     <div class="shot-row"><div class="n">F-01</div><div><div class="nm">Smoke ridge, dawn.</div></div><div class="desc">Wide. Layered smoke against pink/clay sky. No vehicles, no figures — establishing.</div><div class="lens">35mm · f/8 · 1/500</div></div>
     <div class="shot-row"><div class="n">F-02</div><div><div class="nm">Crew briefing, vehicle.</div></div><div class="desc">Three-shot of incident command around hood-mounted screen. Hands pointing at terrain.</div><div class="lens">35mm · f/2.8 · 1/250</div></div>
@@ -318,7 +318,7 @@ add(`
     <div class="shot-row"><div class="n">F-05</div><div><div class="nm">Aftermath, single figure.</div></div><div class="desc">Operator walking the cooled line. Boots in ash. Posture exhausted, not heroic.</div><div class="lens">85mm · f/2.8 · 1/500</div></div>
   </div>
 
-  <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">13.3</span> Agriculture · Logistics · Search &amp; Rescue</h3>
+  <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">13.3</span> Agriculture · Logistics · Search &amp; Rescue</h3>
   <p style="color:var(--graphite);">Each vertical has its own 5-shot canonical list maintained in the Brand Office shared library. Pattern is identical: establishing, hands, action, aftermath, human moment. Shoots that return fewer than four of the five frames are not closed.</p>
 </section>
 `);
@@ -331,7 +331,7 @@ add(`
 <section id="grade" class="page dark">
   <span class="page-num">PG <span>15</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--ember)">15 / Photography</span>Photo Grade<br/>&amp; LUT recipe</div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--accent-text)">15 / Photography</span>Photo Grade<br/>&amp; LUT recipe</div>
     <div>
       <h2 style="color:var(--bone)">Photo Grade</h2>
       <p class="lede" style="color:var(--mute)">A defined post-processing recipe applied to every published image. Lifted shadows, rolled-off highlights, desaturated greens and cyans, warm ochre tilt in midtones. Anyone shooting for Powerus calibrates to this curve.</p>
@@ -376,7 +376,7 @@ add(`
         <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="5.5" letter-spacing="0.5" fill="#7A736A">
           <text x="6" y="9">[ SC-01 // TONE ]</text>
           <text x="118" y="9">γ 2.4</text>
-          <text x="156" y="9" fill="#FF6200">● REC</text>
+          <text x="156" y="9" fill="#FDFAF3">● REC</text>
           <text x="190" y="9">00:01:42</text>
         </g>
 
@@ -462,11 +462,11 @@ add(`
         <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="5.5" letter-spacing="0.4">
           <line x1="6" y1="188" x2="234" y2="188" stroke="rgba(245,241,232,0.10)" stroke-width="0.5"/>
           <text x="8"   y="196" fill="#7A736A">SHAD</text>
-          <text x="36"  y="196" fill="#FF6200">+0.054</text>
+          <text x="36"  y="196" fill="#FDFAF3">+0.054</text>
           <text x="92"  y="196" fill="#7A736A">MID</text>
-          <text x="116" y="196" fill="#FF6200">+0.078</text>
+          <text x="116" y="196" fill="#FDFAF3">+0.078</text>
           <text x="170" y="196" fill="#7A736A">HIGH</text>
-          <text x="200" y="196" fill="#FF6200">−0.024</text>
+          <text x="200" y="196" fill="#FDFAF3">−0.024</text>
         </g>
       </svg>
     </div>
@@ -496,7 +496,7 @@ add(`
         <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="5.5" letter-spacing="0.5" fill="#7A736A">
           <text x="6" y="9">[ SC-02 // PARADE ]</text>
           <text x="108" y="9">REC.709</text>
-          <text x="148" y="9" fill="#FF6200">+0.06 WARM</text>
+          <text x="148" y="9" fill="#FDFAF3">+0.06 WARM</text>
           <text x="200" y="9" fill="#9CA384">−0.20 COOL</text>
         </g>
 
@@ -538,7 +538,7 @@ add(`
           <g class="pad-r">
             <rect x="38" y="24" width="68" height="10" fill="#1A0B04" stroke="#FF6200" stroke-width="0.6"/>
             <rect x="40" y="26" width="3" height="6" fill="#FF6200"/>
-            <text x="46" y="31" fill="#FFB78A">WARM · +6 LUM</text>
+            <text x="46" y="31" fill="#FDFAF3">WARM · +6 LUM</text>
           </g>
           <g class="pad-g" transform="translate(0,12)">
             <rect x="38" y="24" width="68" height="10" fill="#0E110A" stroke="#9CA384" stroke-width="0.6"/>
@@ -570,15 +570,15 @@ add(`
         <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="5.5" letter-spacing="0.4">
           <line x1="6" y1="188" x2="234" y2="188" stroke="rgba(245,241,232,0.10)" stroke-width="0.5"/>
           <text x="6"   y="196" fill="#7A736A">WB</text>
-          <text x="22"  y="196" fill="#FF6200">3850K</text>
+          <text x="22"  y="196" fill="#FDFAF3">3850K</text>
           <text x="58"  y="196" fill="#7A736A">TINT</text>
-          <text x="82"  y="196" fill="#FF6200">+04</text>
+          <text x="82"  y="196" fill="#FDFAF3">+04</text>
           <text x="106" y="196" fill="#7A736A">CAST</text>
-          <text x="130" y="196" fill="#FF6200">WARM</text>
+          <text x="130" y="196" fill="#FDFAF3">WARM</text>
           <text x="160" y="196" fill="#7A736A">SAT</text>
-          <text x="180" y="196" fill="#FF6200">82%</text>
+          <text x="180" y="196" fill="#FDFAF3">82%</text>
           <text x="206" y="196" fill="#7A736A">LUT</text>
-          <text x="222" y="196" fill="#FF6200">V1</text>
+          <text x="222" y="196" fill="#FDFAF3">V1</text>
         </g>
       </svg>
     </div>
@@ -587,7 +587,7 @@ add(`
 
   <div class="col-2" style="margin-top:48px; gap:48px;">
     <div>
-      <h3 style="color:var(--bone)"><span class="num" style="color:var(--ember)">14.1</span> Curve recipe</h3>
+      <h3 style="color:var(--bone)"><span class="num" style="color:var(--accent-text)">14.1</span> Curve recipe</h3>
       <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>SHADOWS</span><span style="color:var(--bone)">+10 LIFT · WARM +6</span></div>
       <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>MIDTONES</span><span style="color:var(--bone)">OCHRE +8 · -4 SAT</span></div>
       <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>HIGHLIGHTS</span><span style="color:var(--bone)">-12 ROLL · COOL +4</span></div>
@@ -595,7 +595,7 @@ add(`
       <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>WHITE POINT</span><span style="color:var(--bone)">ROLLED · NEVER 255</span></div>
     </div>
     <div>
-      <h3 style="color:var(--bone)"><span class="num" style="color:var(--ember)">14.2</span> HSL adjustments</h3>
+      <h3 style="color:var(--bone)"><span class="num" style="color:var(--accent-text)">14.2</span> HSL adjustments</h3>
       <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>RED · ORANGE</span><span style="color:var(--bone)">+6 LUM · -10 SAT</span></div>
       <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>YELLOW</span><span style="color:var(--bone)">SHIFT TO ORANGE</span></div>
       <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>GREEN</span><span style="color:var(--bone)">-25 SAT · MOSS TILT</span></div>
@@ -615,7 +615,7 @@ add(`
 <section id="video-principles" class="page">
   <span class="page-num">PG <span>16</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">16 / Video</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">16 / Video</span></div>
     <div>
       <h2>Video Principles</h2>
       <p class="lede">Powerus video is field documentary with theatrical pacing. We hold shots until they finish breathing. Sound carries weight. Type is sparse and mono. Music is restrained. The mission tells the story; we get out of its way.</p>
@@ -698,7 +698,7 @@ add(`
 
   <div class="col-2" style="margin-top:48px;">
     <div>
-      <h3><span class="num" style="color:var(--ember)">15.1</span> Title card spec</h3>
+      <h3><span class="num" style="color:var(--accent-text)">15.1</span> Title card spec</h3>
       <div class="card dark" style="aspect-ratio:16/9; padding:0; display:flex; align-items:flex-end; justify-content:flex-start; position:relative;">
         <img src="assets/logo/icon-light.svg" alt="" style="position:absolute; top:20px; right:20px; width:22px; height:22px; opacity:0.85;"/>
         <div style="padding:24px;">
@@ -708,7 +708,7 @@ add(`
       </div>
     </div>
     <div>
-      <h3><span class="num" style="color:var(--ember)">15.2</span> End card spec</h3>
+      <h3><span class="num" style="color:var(--accent-text)">15.2</span> End card spec</h3>
       <div class="card dark" style="aspect-ratio:16/9; padding:0; position:relative; overflow:hidden;">
         <!-- Hairline frame & corner ticks -->
         <div style="position:absolute; inset:18px; border:1px solid rgba(245,241,232,0.08); pointer-events:none;"></div>
@@ -721,7 +721,7 @@ add(`
         <img src="assets/logo/icon-light.svg" alt="" style="position:absolute; top:30px; left:32px; width:24px; height:24px;"/>
 
         <!-- Top-right meta -->
-        <div style="position:absolute; top:34px; right:32px; font-family:var(--mono); font-size:9px; letter-spacing:0.28em; color:var(--ember);">● END · 02:00</div>
+        <div style="position:absolute; top:34px; right:32px; font-family:var(--mono); font-size:9px; letter-spacing:0.28em; color:var(--accent-text);">● END · 02:00</div>
 
         <!-- Tagline, lower-left -->
         <div style="position:absolute; left:32px; bottom:72px; max-width:60%;">
@@ -749,7 +749,7 @@ add(`
 <section id="video-templates" class="page">
   <span class="page-num">PG <span>17</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">17 / Video</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">17 / Video</span></div>
     <div>
       <h2>Video Templates</h2>
       <p class="lede">Every Powerus film fits one of five templates. Each carries a fixed beat structure, runtime, and end-card. Editors do not improvise format; they fill it.</p>
@@ -906,19 +906,19 @@ add(`
   <!-- SUPPORTING RULES -->
   <div class="col-3" style="margin-top: 56px;">
     <div>
-      <h3 style="color: var(--mute);"><span class="num" style="color:var(--ember);">18.1</span> Easing</h3>
+      <h3 style="color: var(--mute);"><span class="num" style="color:var(--accent-text);">18.1</span> Easing</h3>
       <p style="font-family:var(--mono); font-size:13px; color:var(--bone); margin-top:14px;">cubic-bezier(.6, .05, .2, 1)</p>
       <p style="color:var(--mute); font-size:13px; line-height:1.55; margin-top:8px;">One curve. Mechanical-feeling, decisive, never bouncy. Never spring physics. Never overshoot. The brand is engineered, not playful.</p>
     </div>
     <div>
-      <h3 style="color: var(--mute);"><span class="num" style="color:var(--ember);">18.2</span> Duration</h3>
+      <h3 style="color: var(--mute);"><span class="num" style="color:var(--accent-text);">18.2</span> Duration</h3>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">MICRO</span><span style="color:var(--bone);">120 MS</span></div>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">STANDARD</span><span style="color:var(--bone);">240 MS</span></div>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">LARGE</span><span style="color:var(--bone);">480 MS</span></div>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">SIGNATURE</span><span style="color:var(--bone);">900 – 1600 MS</span></div>
     </div>
     <div>
-      <h3 style="color: var(--mute);"><span class="num" style="color:var(--ember);">18.3</span> Forbidden</h3>
+      <h3 style="color: var(--mute);"><span class="num" style="color:var(--accent-text);">18.3</span> Forbidden</h3>
       <p style="color:var(--mute); font-size:13px; line-height:1.55; margin-top:14px;">No bounce. No spring. No parallax-on-scroll. No floating cards. No "magic" easing presets. No hover scale-ups. No gradient sweeps that aren't a stroke-on. Anything not on this page is not allowed.</p>
     </div>
   </div>
@@ -933,7 +933,7 @@ add(`
 <section id="components" class="page">
   <span class="page-num">PG <span>19</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">19 / Application</span>Web<br/>Components</div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">19 / Application</span>Web<br/>Components</div>
     <div>
       <h2>Components</h2>
       <p class="lede">The web and the slicks share one layout language: Tektur headlines, visible hairline grid, monospace labels, restrained motion. These are the canonical building blocks.</p>
@@ -974,7 +974,7 @@ add(`
     <div class="comp-tile">
       <h4>18.4 / Telemetry list</h4>
       <div class="data-readout"><span>System</span><span>MATRIX 7I</span></div>
-      <div class="data-readout"><span>Status</span><span style="color:var(--ember)">● LIVE · ON STATION</span></div>
+      <div class="data-readout"><span>Status</span><span style="color:var(--accent-text)">● LIVE · ON STATION</span></div>
       <div class="data-readout"><span>Altitude</span><span>4,820 M</span></div>
       <div class="data-readout"><span>Heading</span><span>082°</span></div>
       <div class="data-readout"><span>Endurance</span><span>22 MIN REMAINING</span></div>
@@ -1004,7 +1004,7 @@ add(`
 <section id="downloads" class="page">
   <span class="page-num">PG <span>20</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">20 / Application</span>Asset<br/>Library<br/><span style="color:var(--stone)">Take what you need.</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">20 / Application</span>Asset<br/>Library<br/><span style="color:var(--stone)">Take what you need.</span></div>
     <div>
       <h2>Downloads</h2>
       <p class="lede">Logos, icons, certifications, and tokens — pulled directly from this document. Product photography and cutouts live in the Image Bank. Every file is the canonical version. If a partner or vendor needs something, send them this page; if they need more, they don't have it for a reason.</p>
@@ -1012,16 +1012,16 @@ add(`
   </div>
 
   <div class="dl-summary">
-    <div><span class="num" style="color:var(--ember)">01</span><span class="count">12</span><span class="label">Logo files</span></div>
-    <div><span class="num" style="color:var(--ember)">02</span><span class="count">3</span><span class="label">Certifications</span></div>
-    <div><span class="num" style="color:var(--ember)">03</span><span class="count">3</span><span class="label">Type &amp; tokens</span></div>
+    <div><span class="num" style="color:var(--accent-text)">01</span><span class="count">12</span><span class="label">Logo files</span></div>
+    <div><span class="num" style="color:var(--accent-text)">02</span><span class="count">3</span><span class="label">Certifications</span></div>
+    <div><span class="num" style="color:var(--accent-text)">03</span><span class="count">3</span><span class="label">Type &amp; tokens</span></div>
   </div>
   <a class="ib-jump" href="#image-bank"><span>Product photography &amp; cutouts · <b id="ib-total"></b> files</span><span>Go to Image Bank →</span></a>
 
   <!-- 20.1 LOGOS -->
   <div class="dl-group">
     <div class="dl-group-head">
-      <h3><span class="num" style="color:var(--ember)">20.1</span>Logos · full logo &amp; icon</h3>
+      <h3><span class="num" style="color:var(--accent-text)">20.1</span>Logos · full logo &amp; icon</h3>
       <button class="dl-grab-all" data-lk-grab="1">GRAB ALL · LOGOS</button>
     </div>
     <p class="ib-intro">Every mark in vector and raster. SVG for print and web, large PNG (2×) for decks and video, small PNG for email, docs, and avatars. Char on light surfaces, bone on dark.</p>
@@ -1031,7 +1031,7 @@ add(`
   <!-- 20.2 CERTIFICATIONS -->
   <div class="dl-group">
     <div class="dl-group-head">
-      <h3><span class="num" style="color:var(--ember)">20.2</span>Certification glyphs</h3>
+      <h3><span class="num" style="color:var(--accent-text)">20.2</span>Certification glyphs</h3>
       <button class="dl-grab-all" data-grab-group="certs">GRAB ALL · CERTS</button>
     </div>
     <div class="dl-rows" data-group="certs">
@@ -1062,7 +1062,7 @@ add(`
   <!-- 20.5 TOKENS -->
   <div class="dl-group">
     <div class="dl-group-head">
-      <h3><span class="num" style="color:var(--ember)">20.3</span>Tokens · color &amp; type</h3>
+      <h3><span class="num" style="color:var(--accent-text)">20.3</span>Tokens · color &amp; type</h3>
       <span class="mono mono-sm" style="color:var(--stone);">GENERATED ON DEMAND</span>
     </div>
     <div class="dl-rows" data-group="tokens">
@@ -1094,7 +1094,7 @@ add(`
     <div class="label">[ TERMS OF USE ]</div>
     <div>
       <p>These assets are released for use by Powerus team members, vetted partners, and authorized vendors only. Do not redistribute, repackage, or post on a public asset library. Lockups and the monogram are trademarks of Powerus, Inc.</p>
-      <p>Modifications to color, proportion, or composition of the logo system are prohibited. See <a href="#clearspace" style="color:var(--ember); text-decoration:underline;">08 / Clear Space &amp; Misuse</a> for hard rules. Questions or exceptions: <span style="font-family:var(--mono); letter-spacing:0.16em; color:var(--char);">squid@power.us</span>.</p>
+      <p>Modifications to color, proportion, or composition of the logo system are prohibited. See <a href="#clearspace" style="color:var(--accent-text); text-decoration:underline;">08 / Clear Space &amp; Misuse</a> for hard rules. Questions or exceptions: <span style="font-family:var(--mono); letter-spacing:0.16em; color:var(--char);">squid@power.us</span>.</p>
     </div>
   </div>
 </section>
@@ -1108,14 +1108,14 @@ add(`
 <section id="collateral" class="page">
   <span class="page-num">PG <span>21</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">21 / Application</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">21 / Application</span></div>
     <div>
       <h2>Collateral</h2>
       <p class="lede">Sales sheets, decks, applied surfaces — every output inherits the same composition language: utility chrome at the edges, a single dominant idea in the center, and copy that earns its space.</p>
     </div>
   </div>
 
-  <h3><span class="num" style="color:var(--ember)">21.1</span> Sales sheets · canonical references</h3>
+  <h3><span class="num" style="color:var(--accent-text)">21.1</span> Sales sheets · canonical references</h3>
   <div class="slick-grid">
     <figure><a href="assets/refs/slick-guardian-3.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-guardian-3.png" alt="Guardian 3 product slick"/></a><figcaption>REF / GUARDIAN 3</figcaption></figure>
     <figure><a href="assets/refs/slick-matrix-7i.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-matrix-7i.png" alt="Matrix 7i product slick"/></a><figcaption>REF / MATRIX 7I</figcaption></figure>
@@ -1149,7 +1149,7 @@ add(`
 <section id="image-bank" class="page">
   <span class="page-num">PG <span>16</span><span class="of">/</span>24</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">16 / Photography</span><span style="color:var(--stone)">By product.</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">16 / Photography</span><span style="color:var(--stone)">By product.</span></div>
     <div>
       <h2>Image Bank</h2>
       <p class="lede">Approved photography and transparent cutouts for every Powerus product, synced with the new power.us. Files tagged New are on the new site. Filter by product or type, click any frame to download the full-resolution file, or grab a whole product at once.</p>

@@ -258,19 +258,19 @@
   <!-- ── Foot rule ────────────────────────────────────────────────── -->
   <div style="margin-top:64px; padding-top:32px; border-top:1px solid rgba(245,241,232,0.12); display:grid; grid-template-columns:repeat(4, 1fr); gap:32px;">
     <div>
-      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.5 / RULES</div>
+      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--accent-text);">19.5 / RULES</div>
       <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Phosphor green is reserved for sensor surfaces. Ember orange is reserved for kinetic surfaces (the interceptor, the target, the threat). The two never blend — a sensor never glows orange, a kinetic asset never glows green.</p>
     </div>
     <div>
-      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.6 / TIMING</div>
+      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--accent-text);">19.6 / TIMING</div>
       <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Every loop runs at the same easing as Motion 18 — cubic-bezier(.6, .05, .2, 1). No bounce, no spring, no overshoot. The radar does not breathe. Idle frames hold. Action frames advance.</p>
     </div>
     <div>
-      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.7 / PLACEMENT</div>
+      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--accent-text);">19.7 / PLACEMENT</div>
       <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Each module is the hero of one product variant page. They never appear stacked, never appear in carousels, never auto-cycle. One product, one motion. The motion <em>is</em> the demonstration.</p>
     </div>
     <div>
-      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.8 / FORMATS</div>
+      <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--accent-text);">19.8 / FORMATS</div>
       <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Ship as inline SVG with CSS animations — no canvas, no WebGL, no video. Decoded under 12&nbsp;KB each. Plays on every browser since 2019. Reduced-motion respected: idle frame holds, no animation runs.</p>
     </div>
   </div>

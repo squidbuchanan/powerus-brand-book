@@ -102,7 +102,7 @@ html.intro-on, html.intro-on body { overflow: hidden; }
 .intro-log .dots { border-bottom: 1px dotted rgba(245,241,232,0.25); transform: translateY(-3px); }
 .intro-log .v { color: var(--stone); }
 .intro-log .ln.ok .v { color: var(--bone); }
-.intro-log .ln:last-child.ok .v { color: var(--ember); }
+.intro-log .ln:last-child.ok .v { color: var(--accent-text); }
 
 /* Progress bar */
 .intro-bar {
@@ -368,7 +368,7 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   transition: color 120ms ease;
 }
 .cover-replay span { font-family: var(--sans); letter-spacing: 0; margin-right: 4px; }
-.cover-replay:hover { color: var(--ember); }
+.cover-replay:hover { color: var(--accent-text); }
 
 @media (max-width: 700px) {
   .intro-hud.tr, .intro-hud.br { display: none; }
