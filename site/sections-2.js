@@ -157,7 +157,7 @@ add(`
   <h3 style="margin-top:48px;"><span class="num" style="color:var(--accent-text)">10.4</span> The slick layout — canonical pattern</h3>
   <p style="color:var(--graphite); margin-bottom:18px; max-width:none;">All single-product collateral inherits this composition: lockup and status line across the top, product name as the main headline in Tektur, with its class in corner brackets, a two-line summary, the cutout centered between four callout stats, four feature cells with line icons, then availability, price, contact, and square certification chips. Hairlines divide every cell. Ember appears only on a video link.</p>
   <div class="placeholder" style="max-width:520px; aspect-ratio: 1632/2112;">
-    <img src="assets/refs/slick-matrix-7i.png" alt="Matrix 7i product slick" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;"/>
+    <img src="assets/refs/slick-matrix-10i-dark.png" alt="Matrix 10i product slick" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;"/>
   </div>
 </section>
 `);
@@ -1117,9 +1117,9 @@ add(`
 
   <h3><span class="num" style="color:var(--accent-text)">21.1</span> Sales sheets · canonical references</h3>
   <div class="slick-grid">
-    <figure><a href="assets/refs/slick-guardian-3.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-guardian-3.png" alt="Guardian 3 product slick"/></a><figcaption>REF / GUARDIAN 3</figcaption></figure>
-    <figure><a href="assets/refs/slick-matrix-7i.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-matrix-7i.png" alt="Matrix 7i product slick"/></a><figcaption>REF / MATRIX 7I</figcaption></figure>
-    <figure><a href="assets/refs/slick-xfold-spy.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-xfold-spy.png" alt="xFold Spy product slick"/></a><figcaption>REF / XFOLD SPY</figcaption></figure>
+    <figure><a href="assets/refs/slick-guardian-3-dark.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-guardian-3-dark.png" alt="Guardian 3 product slick"/></a><figcaption>REF / GUARDIAN 3</figcaption></figure>
+    <figure><a href="assets/refs/slick-matrix-10i-dark.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-matrix-10i-dark.png" alt="Matrix 10i product slick"/></a><figcaption>REF / MATRIX 10I</figcaption></figure>
+    <figure><a href="assets/refs/slick-xfold-spy-dark.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/refs/slick-xfold-spy-dark.png" alt="xFold Spy product slick"/></a><figcaption>REF / XFOLD SPY</figcaption></figure>
   </div>
 
   <div class="hairline" style="margin-top:64px; padding-top:24px;">
