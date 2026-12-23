@@ -93,7 +93,8 @@ add(`
   <div class="col-3" style="margin-top:48px;">
     <div>
       <h3><span class="num">09.2</span> Setting Tektur</h3>
-      <p>One weight, 400. Section headlines are one word where possible and never more than two, with each word capitalized. Headlines and card titles never end in a period; full sentences do. The detail goes in the line below. Tracking is 0 on hero words and -0.035em on headlines. Leading is 1.0.</p>
+      <p>One weight, 400. Section headlines are one word where possible and never more than two. Headlines and card titles never end in a period; full sentences do. The detail goes in the line below. Tracking is 0 on hero words and -0.035em on headlines. Leading is 1.0.</p>
+      <p>In every Tektur headline, capitalize each word except articles and short joining words: a, an, the, of, and, or, to, in, on, for, by, with. They stay lowercase, even at the start of a line. Only the first word of the headline is always capitalized. Example: Powering the Future of Autonomy.</p>
       <p>Tektur is only for the main headline and section headlines. Sub-heads, card titles, product names in lists, body copy, labels, and stats are never set in it. A product name takes Tektur only when it is the main headline of its page or slick.</p>
     </div>
     <div>
