@@ -293,44 +293,6 @@ html.intro-on, html.intro-on body { overflow: hidden; }
 .cover.cover-in .word { opacity: 1; }
 .cover .word { align-self: flex-start; }
 
-/* Lock brackets on the headline */
-.cover-fx { position: absolute; inset: -0.12em -0.18em -0.16em -0.18em; pointer-events: none; z-index: 2; }
-.cover-fx i {
-  position: absolute;
-  width: 0.14em; height: 0.14em;
-  border: 0 solid var(--char);
-  opacity: 0;
-  transform: scale(1.4);
-}
-.cover-fx i:nth-of-type(1) { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; transform-origin: top left; }
-.cover-fx i:nth-of-type(2) { top: 0; right: 0; border-top-width: 2px; border-right-width: 2px; transform-origin: top right; }
-.cover-fx i:nth-of-type(3) { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; transform-origin: bottom right; }
-.cover-fx i:nth-of-type(4) { bottom: 0; left: 0; border-bottom-width: 2px; border-left-width: 2px; transform-origin: bottom left; }
-.cover .word.fx-on .cover-fx i { opacity: 0.35; transform: scale(1); transition: transform 300ms steps(3, end), opacity 0s; }
-.cover .word.fx-lock .cover-fx i { opacity: 1; }
-.cover-fx .tag {
-  position: absolute;
-  right: 0;
-  top: calc(100% + 10px);
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.22em;
-  color: var(--graphite);
-  white-space: nowrap;
-  opacity: 0;
-  line-height: 1;
-}
-.cover-fx .tag::before {
-  content: "";
-  display: inline-block;
-  width: 6px; height: 6px;
-  border-radius: 50%;
-  background: var(--ember);
-  margin-right: 8px;
-  vertical-align: 1px;
-}
-.cover .word.fx-lock .cover-fx .tag { opacity: 1; transition: opacity 0s 160ms; }
-
 /* Replay */
 .cover-replay {
   position: absolute;
@@ -356,16 +318,11 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   .intro-log { left: 24px; width: calc(100vw - 48px); bottom: 96px; font-size: 9px; }
   .intro-bar { left: 24px; right: 24px; }
   .intro-core { width: min(62vw, 300px); top: 42%; }
-  .cover-fx .tag { display: none; }
   .cover-replay { bottom: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .intro { display: none; }
 }
-
-/* Lock marks are transient — they clear after the hold */
-.cover .word.fx-clear .cover-fx i,
-.cover .word.fx-clear .cover-fx .tag { opacity: 0; transition: opacity 240ms steps(3, end); }
 
 /* ============================================================
    Detonation (replaces the shutter split)

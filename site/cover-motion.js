@@ -3,8 +3,6 @@
    • Mono scramble on the eyebrow, reference line and stat row
    • Headline words scramble in one by one, same timing as power.us:
      3 stepped frames, 80ms apart, 190ms between words
-   • Brackets + TARGET · LOCKED lock on, hold, then clear
-     (the resting hero has no lock marks)
    window.__playCover(delayMs) replays it (used by intro skip/replay).
    Start is offset by window.__coverDelay so it lands as the intro
    shutters open.
@@ -23,16 +21,6 @@
   const headline = cover.querySelector('.word[data-headline]');
   const targets = [topEyebrow, refLine, ...statVals].filter(Boolean);
   targets.forEach(el => { el.dataset.final = el.textContent; });
-
-  // Lock brackets around the headline
-  let fx = null;
-  if (headline) {
-    fx = document.createElement('div');
-    fx.className = 'cover-fx';
-    fx.setAttribute('aria-hidden', 'true');
-    fx.innerHTML = '<i></i><i></i><i></i><i></i><span class="tag">TARGET · LOCKED</span>';
-    headline.appendChild(fx);
-  }
 
   let timers = [];
   const at = (ms, fn) => timers.push(setTimeout(fn, ms));
@@ -98,7 +86,6 @@
   function reset() {
     timers.forEach(clearTimeout); timers = [];
     words.forEach(restWord);
-    if (headline) headline.classList.remove('fx-on', 'fx-lock', 'fx-clear');
     cover.classList.remove('cover-in');
   }
 
@@ -115,11 +102,6 @@
 
     if (!headline || REDUCED) return;
     words.forEach((w, i) => scrambleWord(w, D + 120 + i * WORD_GAP));
-    const locked = D + 120 + (words.length - 1) * WORD_GAP + FRAMES * STEP;
-    at(D + 120, () => headline.classList.add('fx-on'));
-    at(locked + 40, () => headline.classList.add('fx-lock'));
-    // Lock holds, then clears so the hero rests clean
-    at(locked + 1440, () => headline.classList.add('fx-clear'));
   }
 
   // Replay control — for presenting
