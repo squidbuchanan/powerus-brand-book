@@ -25,12 +25,12 @@
   font-variation-settings: "opsz" 144;
   font-synthesis: none;
 }
-.section-head h2 { letter-spacing: -0.035em; line-height: 1; }
+.section-head h2 { letter-spacing: -0.015em; line-height: 1; }
 .cover .word { letter-spacing: -0.02em !important; line-height: 0.98 !important; font-size: clamp(52px, 8.6vw, 138px); }
-.manifesto { letter-spacing: -0.035em; line-height: 1.04; }
-.divider .d-title { letter-spacing: -0.035em; line-height: 1; }
+.manifesto { letter-spacing: -0.015em; line-height: 1.04; }
+.divider .d-title { letter-spacing: -0.015em; line-height: 1; }
 .t-display { letter-spacing: 0; line-height: 1; }
-.t-h1, .t-h2 { letter-spacing: -0.035em; }
+.t-h1, .t-h2 { letter-spacing: -0.015em; }
 .t-num { font-size: 64px; font-weight: 400; letter-spacing: -0.04em; line-height: 1; }
 
 /* ── Dark surfaces match the site ──────────────────────────────── */

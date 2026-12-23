@@ -80,8 +80,8 @@ add(`
   <h3 style="margin-top:64px;"><span class="num">09.1</span> The scale</h3>
   <div class="type-scale">
     <div class="type-row"><div class="meta">Display / D1</div><div class="specimen t-display">Autonomy</div><div class="specs">Tektur 400<br/>96+ / 1.0 / 0<br/>Main headline</div></div>
-    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">Mission</div><div class="specs">Tektur 400<br/>64 / 1.0 / -0.035em<br/>Section headlines</div></div>
-    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Image Bank</div><div class="specs">Tektur 400<br/>44 / 1.05 / -0.035em<br/>Section headlines, small screens</div></div>
+    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">Mission</div><div class="specs">Tektur 400<br/>64 / 1.0 / -0.015em<br/>Section headlines</div></div>
+    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Image Bank</div><div class="specs">Tektur 400<br/>44 / 1.05 / -0.015em<br/>Section headlines, small screens</div></div>
     <div class="type-row"><div class="meta">Sub-head / H3</div><div class="specimen t-h3">Built American. Shipped quiet.</div><div class="specs">Manrope 400<br/>28 / 32 / -0.02em<br/>Block titles</div></div>
     <div class="type-row"><div class="meta">Numeral / N1</div><div class="specimen t-num">340</div><div class="specs">Manrope 400<br/>64 / 1.0 / -0.04em<br/>Callout stats</div></div>
     <div class="type-row"><div class="meta">Lede / L1</div><div class="specimen t-lede">Fully autonomous flight and intercept, with onboard seekers and computing.</div><div class="specs">Manrope 400<br/>22 / 31 / -0.01em<br/>Intros</div></div>
@@ -93,7 +93,7 @@ add(`
   <div class="col-3" style="margin-top:48px;">
     <div>
       <h3><span class="num">09.2</span> Setting Tektur</h3>
-      <p>One weight, 400. Section headlines are one word where possible and never more than two. Headlines and card titles never end in a period; full sentences do. The detail goes in the line below. Tracking is 0 on hero words and -0.035em on headlines. Leading is 1.0.</p>
+      <p>One weight, 400. Section headlines are one word where possible and never more than two. Headlines and card titles never end in a period; full sentences do. The detail goes in the line below. Tracking is 0 on hero words and -0.015em on headlines. Leading is 1.0.</p>
       <p>In every Tektur headline, capitalize each word except articles and short joining words: a, an, the, of, and, or, to, in, on, for, by, with. They stay lowercase, even at the start of a line. Only the first word of the headline is always capitalized. Example: Powering the Future of Autonomy.</p>
       <p>Tektur is only for the main headline and section headlines. Sub-heads, card titles, product names in lists, body copy, labels, and stats are never set in it. A product name takes Tektur only when it is the main headline of its page or slick.</p>
     </div>
