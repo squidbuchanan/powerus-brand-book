@@ -51,7 +51,7 @@ add(`
     <div class="u-stone">STONE · 10%</div>
     <div class="u-ember">5%</div>
   </div>
-  <p style="margin-top:14px; color:var(--graphite); font-size:14px;">On the web, dark pages sit on #121211 with panels at #1E1E1D, and all text is bone. Selected states and primary buttons are bone, not ember.</p>
+  <p style="margin-top:14px; color:var(--graphite); font-size:14px;">On the web, dark pages sit on #121211 with panels at #1E1E1D, text is bone, and secondary text is #B4B4B4. Selected states and primary buttons are bone, not ember.</p>
   <p style="margin-top:14px; color:var(--graphite); font-size:14px;">If you exceed 5% Ember on a surface, you are using it wrong. Pull it back. Let the photography carry the warmth.</p>
 </section>
 `);
@@ -67,7 +67,7 @@ add(`
     <div class="meta"><span class="num">10 / System</span>Typography<br/><span style="color:var(--stone)">Tektur. Manrope. JetBrains Mono.</span></div>
     <div>
       <h2>Tektur Leads.<br/>Manrope Explains.</h2>
-      <p class="lede">Tektur Custom sets every headline and product name. Manrope carries sub-heads, body copy, and large numerals. JetBrains Mono carries labels, readouts, and buttons. Three voices, each with one job.</p>
+      <p class="lede">Tektur Custom sets the main headline and the section headlines, and nothing else. Manrope carries sub-heads, item names, body copy, and large numerals. JetBrains Mono carries labels, readouts, and buttons. Three voices, each with one job.</p>
     </div>
   </div>
 
@@ -79,9 +79,9 @@ add(`
 
   <h3 style="margin-top:64px;"><span class="num">09.1</span> The scale</h3>
   <div class="type-scale">
-    <div class="type-row"><div class="meta">Display / D1</div><div class="specimen t-display">Autonomy</div><div class="specs">Tektur 400<br/>96+ / 1.0 / 0<br/>Heroes, covers</div></div>
-    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">Guardian 3</div><div class="specs">Tektur 400<br/>64 / 1.0 / -0.035em<br/>Product names, section opens</div></div>
-    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Counter-Drone Interceptor</div><div class="specs">Tektur 400<br/>44 / 1.05 / -0.035em<br/>Short headlines</div></div>
+    <div class="type-row"><div class="meta">Display / D1</div><div class="specimen t-display">Autonomy</div><div class="specs">Tektur 400<br/>96+ / 1.0 / 0<br/>Main headline</div></div>
+    <div class="type-row"><div class="meta">Heading / H1</div><div class="specimen t-h1">The Mission Extends.</div><div class="specs">Tektur 400<br/>64 / 1.0 / -0.035em<br/>Section headlines</div></div>
+    <div class="type-row"><div class="meta">Heading / H2</div><div class="specimen t-h2">Counter-Drone Interceptor</div><div class="specs">Tektur 400<br/>44 / 1.05 / -0.035em<br/>Section headlines, small screens</div></div>
     <div class="type-row"><div class="meta">Sub-head / H3</div><div class="specimen t-h3">Built American. Shipped quiet.</div><div class="specs">Manrope 400<br/>28 / 32 / -0.02em<br/>Block titles</div></div>
     <div class="type-row"><div class="meta">Numeral / N1</div><div class="specimen t-num">340</div><div class="specs">Manrope 400<br/>64 / 1.0 / -0.04em<br/>Callout stats</div></div>
     <div class="type-row"><div class="meta">Lede / L1</div><div class="specimen t-lede">Fully autonomous flight and intercept, with onboard seekers and computing.</div><div class="specs">Manrope 400<br/>22 / 31 / -0.01em<br/>Intros</div></div>
@@ -94,7 +94,7 @@ add(`
     <div>
       <h3><span class="num">09.2</span> Setting Tektur</h3>
       <p>One weight, 400. Capitalize Every Word when a headline runs longer than one. Tracking is 0 on hero words and -0.035em on headlines. Leading is 1.0. Wrap by hand and never leave a single short word alone on its own line.</p>
-      <p>Tektur is for headlines and product names only. Never set body copy, sentences, labels, or stats in it.</p>
+      <p>Tektur is only for the main headline and section headlines. Sub-heads, card titles, product names in lists, body copy, labels, and stats are never set in it. A product name takes Tektur only when it is the main headline of its page or slick.</p>
     </div>
     <div>
       <h3><span class="num">09.3</span> Lock the Display cut</h3>
@@ -155,7 +155,7 @@ add(`
   </div>
 
   <h3 style="margin-top:48px;"><span class="num" style="color:var(--ember)">10.4</span> The slick layout — canonical pattern</h3>
-  <p style="color:var(--graphite); margin-bottom:18px; max-width:none;">All single-product collateral inherits this composition: lockup and status line across the top, product name in Tektur with its class in corner brackets, a two-line summary, the cutout centered between four callout stats, four feature cells with line icons, then availability, price, contact, and square certification chips. Hairlines divide every cell. Ember appears only on a video link.</p>
+  <p style="color:var(--graphite); margin-bottom:18px; max-width:none;">All single-product collateral inherits this composition: lockup and status line across the top, product name as the main headline in Tektur, with its class in corner brackets, a two-line summary, the cutout centered between four callout stats, four feature cells with line icons, then availability, price, contact, and square certification chips. Hairlines divide every cell. Ember appears only on a video link.</p>
   <div class="placeholder" style="max-width:520px; aspect-ratio: 1632/2112;">
     <img src="assets/refs/slick-matrix-7i.png" alt="Matrix 7i product slick" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;"/>
   </div>
@@ -331,10 +331,10 @@ add(`
 <section id="grade" class="page dark">
   <span class="page-num">PG <span>15</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--ember)">15 / Photography</span>Photo Grade<br/>&amp; LUT recipe</div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--ember)">15 / Photography</span>Photo Grade<br/>&amp; LUT recipe</div>
     <div>
       <h2 style="color:var(--bone)">The Powerus<br/>Look.</h2>
-      <p class="lede" style="color:var(--dust)">A defined post-processing recipe applied to every published image. Lifted shadows, rolled-off highlights, desaturated greens and cyans, warm ochre tilt in midtones. Anyone shooting for Powerus calibrates to this curve.</p>
+      <p class="lede" style="color:var(--mute)">A defined post-processing recipe applied to every published image. Lifted shadows, rolled-off highlights, desaturated greens and cyans, warm ochre tilt in midtones. Anyone shooting for Powerus calibrates to this curve.</p>
     </div>
   </div>
 
@@ -588,20 +588,20 @@ add(`
   <div class="col-2" style="margin-top:48px; gap:48px;">
     <div>
       <h3 style="color:var(--bone)"><span class="num" style="color:var(--ember)">14.1</span> Curve recipe</h3>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>SHADOWS</span><span style="color:var(--bone)">+10 LIFT · WARM +6</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>MIDTONES</span><span style="color:var(--bone)">OCHRE +8 · -4 SAT</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>HIGHLIGHTS</span><span style="color:var(--bone)">-12 ROLL · COOL +4</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>BLACK POINT</span><span style="color:var(--bone)">RAISED · NEVER 0,0,0</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>WHITE POINT</span><span style="color:var(--bone)">ROLLED · NEVER 255</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>SHADOWS</span><span style="color:var(--bone)">+10 LIFT · WARM +6</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>MIDTONES</span><span style="color:var(--bone)">OCHRE +8 · -4 SAT</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>HIGHLIGHTS</span><span style="color:var(--bone)">-12 ROLL · COOL +4</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>BLACK POINT</span><span style="color:var(--bone)">RAISED · NEVER 0,0,0</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>WHITE POINT</span><span style="color:var(--bone)">ROLLED · NEVER 255</span></div>
     </div>
     <div>
       <h3 style="color:var(--bone)"><span class="num" style="color:var(--ember)">14.2</span> HSL adjustments</h3>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>RED · ORANGE</span><span style="color:var(--bone)">+6 LUM · -10 SAT</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>YELLOW</span><span style="color:var(--bone)">SHIFT TO ORANGE</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>GREEN</span><span style="color:var(--bone)">-25 SAT · MOSS TILT</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>CYAN · BLUE</span><span style="color:var(--bone)">-20 SAT · -8 LUM</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>GRAIN</span><span style="color:var(--bone)">FILM 35 · SIZE 25</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>FILE</span><span style="color:var(--bone)">PWR_LUT_V1.cube</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>RED · ORANGE</span><span style="color:var(--bone)">+6 LUM · -10 SAT</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>YELLOW</span><span style="color:var(--bone)">SHIFT TO ORANGE</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>GREEN</span><span style="color:var(--bone)">-25 SAT · MOSS TILT</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>CYAN · BLUE</span><span style="color:var(--bone)">-20 SAT · -8 LUM</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>GRAIN</span><span style="color:var(--bone)">FILM 35 · SIZE 25</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>FILE</span><span style="color:var(--bone)">PWR_LUT_V1.cube</span></div>
     </div>
   </div>
 </section>
@@ -702,7 +702,7 @@ add(`
       <div class="card dark" style="aspect-ratio:16/9; padding:0; display:flex; align-items:flex-end; justify-content:flex-start; position:relative;">
         <img src="assets/logo/icon-light.svg" alt="" style="position:absolute; top:20px; right:20px; width:22px; height:22px; opacity:0.85;"/>
         <div style="padding:24px;">
-          <div style="font-family:var(--mono); font-size:11px; letter-spacing:0.22em; color:var(--dust); margin-bottom:6px;">[ MISSION FILM // 03 ]</div>
+          <div style="font-family:var(--mono); font-size:11px; letter-spacing:0.22em; color:var(--mute); margin-bottom:6px;">[ MISSION FILM // 03 ]</div>
           <div style="font-size:36px; font-weight:400; letter-spacing:-0.025em; line-height:1; color:var(--bone);">First light over<br/>Shasta County.</div>
         </div>
       </div>
@@ -846,10 +846,10 @@ add(`
 <section id="motion" class="page dark">
   <span class="page-num">PG <span>18</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">18 / Motion</span>Motion<br/>Principles<br/><span style="color:var(--stone)">Mechanical. Intentional.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">18 / Motion</span>Motion<br/>Principles<br/><span style="color:var(--stone)">Mechanical. Intentional.</span></div>
     <div>
       <h2 style="color:var(--bone);">How The Brand<br/>Moves.</h2>
-      <p class="lede" style="color:var(--dust);">Three signature behaviors. Every Powerus surface — film, app, deck, web — uses these and only these. Motion in our system behaves like instrumentation, not animation. Things deploy, latch, and read out. They don't perform.</p>
+      <p class="lede" style="color:var(--mute);">Three signature behaviors. Every Powerus surface — film, app, deck, web — uses these and only these. Motion in our system behaves like instrumentation, not animation. Things deploy, latch, and read out. They don't perform.</p>
     </div>
   </div>
 
@@ -906,20 +906,20 @@ add(`
   <!-- SUPPORTING RULES -->
   <div class="col-3" style="margin-top: 56px;">
     <div>
-      <h3 style="color: var(--dust);"><span class="num" style="color:var(--ember);">18.1</span> Easing</h3>
+      <h3 style="color: var(--mute);"><span class="num" style="color:var(--ember);">18.1</span> Easing</h3>
       <p style="font-family:var(--mono); font-size:13px; color:var(--bone); margin-top:14px;">cubic-bezier(.6, .05, .2, 1)</p>
-      <p style="color:var(--dust); font-size:13px; line-height:1.55; margin-top:8px;">One curve. Mechanical-feeling, decisive, never bouncy. Never spring physics. Never overshoot. The brand is engineered, not playful.</p>
+      <p style="color:var(--mute); font-size:13px; line-height:1.55; margin-top:8px;">One curve. Mechanical-feeling, decisive, never bouncy. Never spring physics. Never overshoot. The brand is engineered, not playful.</p>
     </div>
     <div>
-      <h3 style="color: var(--dust);"><span class="num" style="color:var(--ember);">18.2</span> Duration</h3>
+      <h3 style="color: var(--mute);"><span class="num" style="color:var(--ember);">18.2</span> Duration</h3>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">MICRO</span><span style="color:var(--bone);">120 MS</span></div>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">STANDARD</span><span style="color:var(--bone);">240 MS</span></div>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">LARGE</span><span style="color:var(--bone);">480 MS</span></div>
       <div class="data-readout" style="border-color: rgba(245,241,232,0.18);"><span style="color:var(--stone);">SIGNATURE</span><span style="color:var(--bone);">900 – 1600 MS</span></div>
     </div>
     <div>
-      <h3 style="color: var(--dust);"><span class="num" style="color:var(--ember);">18.3</span> Forbidden</h3>
-      <p style="color:var(--dust); font-size:13px; line-height:1.55; margin-top:14px;">No bounce. No spring. No parallax-on-scroll. No floating cards. No "magic" easing presets. No hover scale-ups. No gradient sweeps that aren't a stroke-on. Anything not on this page is not allowed.</p>
+      <h3 style="color: var(--mute);"><span class="num" style="color:var(--ember);">18.3</span> Forbidden</h3>
+      <p style="color:var(--mute); font-size:13px; line-height:1.55; margin-top:14px;">No bounce. No spring. No parallax-on-scroll. No floating cards. No "magic" easing presets. No hover scale-ups. No gradient sweeps that aren't a stroke-on. Anything not on this page is not allowed.</p>
     </div>
   </div>
 </section>
@@ -936,7 +936,7 @@ add(`
     <div class="meta"><span class="num" style="color:var(--ember)">19 / Application</span>Web<br/>Components</div>
     <div>
       <h2>Built Like<br/>The Slicks.</h2>
-      <p class="lede">The web and the slicks share one layout language: Tektur names, visible hairline grid, monospace labels, restrained motion. These are the canonical building blocks.</p>
+      <p class="lede">The web and the slicks share one layout language: Tektur headlines, visible hairline grid, monospace labels, restrained motion. These are the canonical building blocks.</p>
     </div>
   </div>
 

@@ -1,6 +1,6 @@
 /* ─────────────────────────────────────────────────────────────────
    v3.css — Powerus v3 styling (December 2026). Loaded last.
-   Tektur Custom for headlines and product names, Manrope for text and
+   Tektur Custom for the main headline and section headlines only, Manrope for text and
    numerals, JetBrains Mono for labels and buttons. Ember stays a signal.
    ───────────────────────────────────────────────────────────────── */
 @font-face {
@@ -18,8 +18,6 @@
 .cover .word,
 .manifesto,
 .divider .d-title,
-.div-card .d-name,
-.ib-pname,
 .t-display, .t-h1, .t-h2 {
   font-family: var(--tek);
   font-weight: 400;
@@ -31,7 +29,6 @@
 .cover .word { letter-spacing: -0.02em !important; line-height: 0.98 !important; font-size: clamp(52px, 8.6vw, 138px); }
 .manifesto { letter-spacing: -0.035em; line-height: 1.04; }
 .divider .d-title { letter-spacing: -0.035em; line-height: 1; }
-.div-card .d-name, .ib-pname { letter-spacing: -0.02em; }
 .t-display { letter-spacing: 0; line-height: 1; }
 .t-h1, .t-h2 { letter-spacing: -0.035em; }
 .t-num { font-size: 64px; font-weight: 400; letter-spacing: -0.04em; line-height: 1; }
@@ -41,7 +38,7 @@ section.page.dark { background-color: #121211; }
 
 /* ── Ember is a signal, not a label colour ─────────────────────── */
 .section-head .meta .num, h3 .num, .dl-summary .num { color: var(--graphite) !important; }
-section.page.dark .section-head .meta .num, section.page.dark h3 .num { color: var(--dust) !important; }
+section.page.dark .section-head .meta .num, section.page.dark h3 .num { color: var(--mute) !important; }
 .rail nav a.active .tc-num { color: var(--char); }
 .index-grid .item .n, .ib-idx, .tmpl .id, .dl-group-head h3 .num { color: var(--graphite) !important; }
 .ib-jump span:last-child { color: inherit; }
@@ -114,7 +111,7 @@ section.page.dark .section-head .meta .num, section.page.dark h3 .num { color: v
   font: 500 11px/1.4 var(--mono);
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--dust);
+  color: var(--mute);
 }
 .tk-glyphs {
   margin-top: 32px;

@@ -68,7 +68,7 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   font-size: 10.5px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--dust);
+  color: var(--mute);
   line-height: 1.8;
   opacity: 0;
   transition: opacity 200ms steps(2, end) 120ms;
@@ -95,7 +95,7 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   gap: 10px;
   align-items: baseline;
   padding: 3px 0;
-  color: var(--dust);
+  color: var(--mute);
   visibility: hidden;
 }
 .intro-log .ln.on { visibility: visible; }
@@ -230,7 +230,7 @@ html.intro-on, html.intro-on body { overflow: hidden; }
   font-size: 10.5px;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--dust);
+  color: var(--mute);
   opacity: 0;
   transition: opacity 200ms steps(2, end) 400ms;
 }

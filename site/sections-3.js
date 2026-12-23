@@ -21,10 +21,10 @@
 <section id="motion-graphics" class="page dark">
   <span class="page-num">PG <span>19</span><span class="of">/</span>22</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">19 / Motion</span>Motion<br/>Graphics<br/><span style="color:var(--stone)">Radar &amp; HUD modules.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">19 / Motion</span>Motion<br/>Graphics<br/><span style="color:var(--stone)">Radar &amp; HUD modules.</span></div>
     <div>
       <h2 style="color:var(--bone);">Instruments,<br/>Not Animations.</h2>
-      <p class="lede" style="color:var(--dust);">A motion-graphics library built for the Guardian-1 Interceptor product page. Four radar/HUD modules, each tied to a specific stage of engagement: track, sweep, lock, swarm. They share one rule: every pixel is on screen because something is being measured. None of them are decorative. None of them push, parallax, or breathe.</p>
+      <p class="lede" style="color:var(--mute);">A motion-graphics library built for the Guardian-1 Interceptor product page. Four radar/HUD modules, each tied to a specific stage of engagement: track, sweep, lock, swarm. They share one rule: every pixel is on screen because something is being measured. None of them are decorative. None of them push, parallax, or breathe.</p>
     </div>
   </div>
 
@@ -259,19 +259,19 @@
   <div style="margin-top:64px; padding-top:32px; border-top:1px solid rgba(245,241,232,0.12); display:grid; grid-template-columns:repeat(4, 1fr); gap:32px;">
     <div>
       <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.5 / RULES</div>
-      <p style="color:var(--dust); font-size:13px; line-height:1.6; margin-top:14px;">Phosphor green is reserved for sensor surfaces. Ember orange is reserved for kinetic surfaces (the interceptor, the target, the threat). The two never blend — a sensor never glows orange, a kinetic asset never glows green.</p>
+      <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Phosphor green is reserved for sensor surfaces. Ember orange is reserved for kinetic surfaces (the interceptor, the target, the threat). The two never blend — a sensor never glows orange, a kinetic asset never glows green.</p>
     </div>
     <div>
       <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.6 / TIMING</div>
-      <p style="color:var(--dust); font-size:13px; line-height:1.6; margin-top:14px;">Every loop runs at the same easing as Motion 18 — cubic-bezier(.6, .05, .2, 1). No bounce, no spring, no overshoot. The radar does not breathe. Idle frames hold. Action frames advance.</p>
+      <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Every loop runs at the same easing as Motion 18 — cubic-bezier(.6, .05, .2, 1). No bounce, no spring, no overshoot. The radar does not breathe. Idle frames hold. Action frames advance.</p>
     </div>
     <div>
       <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.7 / PLACEMENT</div>
-      <p style="color:var(--dust); font-size:13px; line-height:1.6; margin-top:14px;">Each module is the hero of one product variant page. They never appear stacked, never appear in carousels, never auto-cycle. One product, one motion. The motion <em>is</em> the demonstration.</p>
+      <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Each module is the hero of one product variant page. They never appear stacked, never appear in carousels, never auto-cycle. One product, one motion. The motion <em>is</em> the demonstration.</p>
     </div>
     <div>
       <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.22em; color:var(--ember);">19.8 / FORMATS</div>
-      <p style="color:var(--dust); font-size:13px; line-height:1.6; margin-top:14px;">Ship as inline SVG with CSS animations — no canvas, no WebGL, no video. Decoded under 12&nbsp;KB each. Plays on every browser since 2019. Reduced-motion respected: idle frame holds, no animation runs.</p>
+      <p style="color:var(--mute); font-size:13px; line-height:1.6; margin-top:14px;">Ship as inline SVG with CSS animations — no canvas, no WebGL, no video. Decoded under 12&nbsp;KB each. Plays on every browser since 2019. Reduced-motion respected: idle frame holds, no animation runs.</p>
     </div>
   </div>
 </section>

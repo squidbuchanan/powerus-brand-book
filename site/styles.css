@@ -15,6 +15,7 @@
   --clay: #A8806A;
   --moss: #6F7158;
   --dust: #C2B5A0;
+  --mute: #B4B4B4; /* secondary text on dark */
   --basalt: #2B2925;
 
   --rail: 288px;
@@ -219,9 +220,9 @@ section.page.dark {
     linear-gradient(to bottom, rgba(245,241,232,0.04) 1px, transparent 1px);
   background-size: 48px 48px;
 }
-section.page.dark .mono { color: var(--dust); }
+section.page.dark .mono { color: var(--mute); }
 section.page.dark .hairline { border-color: rgba(245,241,232,0.18); }
-section.page.dark .eyebrow { color: var(--dust); }
+section.page.dark .eyebrow { color: var(--mute); }
 section.page.dark .eyebrow .bracket { color: var(--graphite); }
 
 .page-num {

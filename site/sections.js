@@ -111,7 +111,7 @@ add(`
   <div class="manifesto">
     Autonomy Is Not A Product. It Is A <span class="em">Posture</span>.
   </div>
-  <p style="color:var(--dust); max-width:60ch; margin-top:32px; font-size:15px; line-height:1.7;">Seven axioms. Strong opinions, not aspirational values. The standard the company is built to defend — quotable in a hearing, defensible in a press cycle, true today and true in fifty years. Every page that follows is downstream of these.</p>
+  <p style="color:var(--mute); max-width:60ch; margin-top:32px; font-size:15px; line-height:1.7;">Seven axioms. Strong opinions, not aspirational values. The standard the company is built to defend — quotable in a hearing, defensible in a press cycle, true today and true in fifty years. Every page that follows is downstream of these.</p>
 
   <div class="axiom-list">
     <div class="axiom">
@@ -332,38 +332,38 @@ add(`
 <section id="origin" class="page dark">
   <span class="page-num">PG <span>04</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">04 / Foundation</span>U.S. Origin<br/><span style="color:var(--stone)">Built here. On purpose.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">04 / Foundation</span>U.S. Origin<br/><span style="color:var(--stone)">Built here. On purpose.</span></div>
     <div>
       <h2>Built In The<br/>United States.</h2>
-      <p class="lede" style="color:var(--dust)">This is not a marketing claim. It is a manufacturing posture, a supply-chain decision, and a national-security commitment. Powerus designs, manufactures, assembles, tests, and supports every airframe inside the United States. Every unit. Every variant. Every serial.</p>
+      <p class="lede" style="color:var(--mute)">This is not a marketing claim. It is a manufacturing posture, a supply-chain decision, and a national-security commitment. Powerus designs, manufactures, assembles, tests, and supports every airframe inside the United States. Every unit. Every variant. Every serial.</p>
     </div>
   </div>
 
   <!-- Doctrine -->
   <div class="col-2" style="margin-top: 56px; gap: 64px;">
     <div>
-      <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.1</span> The doctrine</h3>
+      <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.1</span> The doctrine</h3>
       <div style="font-family: var(--display); font-size: 32px; font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: var(--bone); margin-top: 18px;">The aircraft fighting for American interests should be built by American hands, on American soil, from American parts.</div>
-      <p style="color: var(--dust); margin-top: 18px; max-width: 52ch;">When we say "Powering the future of autonomy," we mean a future where the country that depends on the aircraft also makes the aircraft. That's not nostalgia. It is supply-chain hardening, IP protection, and operational sovereignty in a single decision.</p>
+      <p style="color: var(--mute); margin-top: 18px; max-width: 52ch;">When we say "Powering the future of autonomy," we mean a future where the country that depends on the aircraft also makes the aircraft. That's not nostalgia. It is supply-chain hardening, IP protection, and operational sovereignty in a single decision.</p>
     </div>
     <div>
-      <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.2</span> What this gets the operator</h3>
+      <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.2</span> What this gets the operator</h3>
       <div style="display: grid; gap: 0; margin-top: 18px; border-top: 1px solid rgba(245,241,232,0.18);">
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(245,241,232,0.18); align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">01</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">No export holds, no cleared-supply delays.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">DoD-compatible, ITAR-aware from day one.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">No export holds, no cleared-supply delays.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">DoD-compatible, ITAR-aware from day one.</div></div>
         </div>
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(245,241,232,0.18); align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">02</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Firmware is ours, signed and sovereign.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">No foreign radios. No foreign flight stack. No phone-home.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Firmware is ours, signed and sovereign.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">No foreign radios. No foreign flight stack. No phone-home.</div></div>
         </div>
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(245,241,232,0.18); align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">03</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Replacement parts ship in days, not seasons.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">No Pacific transit, no customs lottery, no surprise tariff.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Replacement parts ship in days, not seasons.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">No Pacific transit, no customs lottery, no surprise tariff.</div></div>
         </div>
         <div style="display:grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 16px 0; align-items: baseline;">
           <span style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ember);">04</span>
-          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Engineers fly to the field, not the factory.</div><div style="color: var(--dust); font-size: 14px; margin-top: 4px;">U.S. manufacturing means U.S. engineers in the same time zone as the operator.</div></div>
+          <div><div style="color: var(--bone); font-weight: 600; font-size: 16px;">Engineers fly to the field, not the factory.</div><div style="color: var(--mute); font-size: 14px; margin-top: 4px;">U.S. manufacturing means U.S. engineers in the same time zone as the operator.</div></div>
         </div>
       </div>
     </div>
@@ -371,7 +371,7 @@ add(`
 
   <!-- Cert chips -->
   <div style="margin-top: 64px;">
-    <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.3</span> Certification posture</h3>
+    <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.3</span> Certification posture</h3>
     <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);"><img class="cert-icon" src="assets/cert/us-flag.png" alt=""/>U.S. Manufactured</span>
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);"><img class="cert-icon" src="assets/cert/ndaa.png" alt=""/>NDAA Section 848</span>
@@ -381,15 +381,15 @@ add(`
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);">CMMC L2 (in audit)</span>
       <span class="chip" style="border-color: rgba(245,241,232,0.4); color: var(--bone);">ITAR-registered</span>
     </div>
-    <p style="color: var(--dust); font-size: 13px; margin-top: 16px; max-width: 80ch;">These chips appear on every spec sheet, every product slick, and every public-facing surface where origin is relevant. Order is fixed: U.S. Manufactured first, always.</p>
+    <p style="color: var(--mute); font-size: 13px; margin-top: 16px; max-width: 80ch;">These chips appear on every spec sheet, every product slick, and every public-facing surface where origin is relevant. Order is fixed: U.S. Manufactured first, always.</p>
   </div>
 
   <!-- Footprint -->
   <div style="margin-top: 64px;">
-    <h3 style="color: var(--dust)"><span class="num" style="color:var(--ember)">04.4</span> Footprint</h3>
+    <h3 style="color: var(--mute)"><span class="num" style="color:var(--ember)">04.4</span> Footprint</h3>
     <div style="margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: baseline;">
       <div style="font-family: var(--display); font-size: clamp(28px, 3.2vw, 44px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.1; color: var(--bone);">Manufactured in<br/><span style="color: var(--ember);">Rock Hill, South Carolina.</span></div>
-      <p style="color: var(--dust); font-size: 14px; line-height: 1.6; max-width: 52ch; padding-top: 8px;">Every Powerus serial number traces back through a U.S. supply chain to a final-assembly line in Rock Hill. The provenance is auditable, end to end.</p>
+      <p style="color: var(--mute); font-size: 14px; line-height: 1.6; max-width: 52ch; padding-top: 8px;">Every Powerus serial number traces back through a U.S. supply chain to a final-assembly line in Rock Hill. The provenance is auditable, end to end.</p>
     </div>
   </div>
 
@@ -543,10 +543,10 @@ add(`
 <section id="monogram" class="page dark">
   <span class="page-num">PG <span>07</span><span class="of">/</span>21</span>
   <div class="section-head">
-    <div class="meta" style="color:var(--dust)"><span class="num" style="color:var(--bone)">07 / Identity</span>The Monogram<br/><span style="color:var(--stone)">Used alone, with weight.</span></div>
+    <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">07 / Identity</span>The Monogram<br/><span style="color:var(--stone)">Used alone, with weight.</span></div>
     <div>
       <h2 style="color:var(--bone)">Standalone.<br/>Stoic.</h2>
-      <p class="lede" style="color:var(--dust)">The Powerus mark, alone, is a signature gesture. Used at oversize on covers, end-cards, and merch when the brand is already established in the moment.</p>
+      <p class="lede" style="color:var(--mute)">The Powerus mark, alone, is a signature gesture. Used at oversize on covers, end-cards, and merch when the brand is already established in the moment.</p>
     </div>
   </div>
 
@@ -566,14 +566,14 @@ add(`
     </div>
     <div>
       <h3 style="color:var(--bone)"><span class="num" style="color:var(--ember)">06.1</span> When to use the monogram alone</h3>
-      <p style="color:var(--dust)">The monogram is a closing gesture, not an opening one. Use it where the audience has already been introduced to the brand within the surface (e.g. video end-card after a lockup intro, app icon, page corner watermark, oversize merch hit).</p>
+      <p style="color:var(--mute)">The monogram is a closing gesture, not an opening one. Use it where the audience has already been introduced to the brand within the surface (e.g. video end-card after a lockup intro, app icon, page corner watermark, oversize merch hit).</p>
 
       <h3 style="color:var(--bone); margin-top:32px;"><span class="num" style="color:var(--ember)">06.2</span> Preferred surfaces</h3>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>VIDEO END-CARD</span><span style="color:var(--bone)">FULL-BLEED · 60% AREA</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>APP / FAVICON</span><span style="color:var(--bone)">SQUARE TILE</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>MERCH · CHEST HIT</span><span style="color:var(--bone)">EMBROIDERED · 70 MM</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>MERCH · BACK PRINT</span><span style="color:var(--bone)">SCREENPRINT · 280 MM</span></div>
-      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--dust);"><span>VEHICLE / CRATE</span><span style="color:var(--bone)">STENCIL · 200 MM MIN</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>VIDEO END-CARD</span><span style="color:var(--bone)">FULL-BLEED · 60% AREA</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>APP / FAVICON</span><span style="color:var(--bone)">SQUARE TILE</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>MERCH · CHEST HIT</span><span style="color:var(--bone)">EMBROIDERED · 70 MM</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>MERCH · BACK PRINT</span><span style="color:var(--bone)">SCREENPRINT · 280 MM</span></div>
+      <div class="data-readout" style="border-color:rgba(245,241,232,.15); color:var(--mute);"><span>VEHICLE / CRATE</span><span style="color:var(--bone)">STENCIL · 200 MM MIN</span></div>
     </div>
   </div>
 </section>

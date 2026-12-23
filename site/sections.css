@@ -338,11 +338,11 @@
 .logo-tile.bone { background: var(--bone); }
 .logo-tile.bone-2 { background: var(--bone-3); }
 .logo-tile.char { background: var(--char); color: var(--bone); }
-.logo-tile.char .tag { color: var(--dust); }
+.logo-tile.char .tag { color: var(--mute); }
 .logo-tile.ember { background: var(--ember); }
 .logo-tile.ember .tag { color: rgba(255,255,255,.85); }
 .logo-tile.photo { background: linear-gradient(135deg, #2b2925 0%, #4a3f33 100%); }
-.logo-tile.photo .tag { color: var(--dust); }
+.logo-tile.photo .tag { color: var(--mute); }
 
 /* Clear space diagram */
 .clearspace-diagram {
@@ -558,7 +558,7 @@
   padding: 20px;
   border: 1px solid var(--char);
 }
-.curve .label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.22em; color: var(--dust); margin-bottom: 12px; }
+.curve .label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.22em; color: var(--mute); margin-bottom: 12px; }
 .curve svg { width: 100%; height: 240px; display: block; }
 .lut-stack .curve { padding: 24px; }
 .lut-stack svg { width: 100%; height: auto; aspect-ratio: 240/200; display: block; }
@@ -602,7 +602,7 @@
   padding-bottom: 10px;
   border-bottom: 1px solid rgba(245,241,232,0.08);
   margin-bottom: 14px;
-  color: var(--dust);
+  color: var(--mute);
 }
 .curve-scope .label .lbl-l { color: var(--bone); }
 .curve-scope .label .lbl-r { color: var(--ember); font-size: 9px; letter-spacing: 0.26em; }
@@ -766,7 +766,7 @@
   background: var(--char);
   display: flex; align-items: center; justify-content: center;
 }
-.merch-tile.tee .nm { color: var(--dust); }
+.merch-tile.tee .nm { color: var(--mute); }
 .merch-tile.tee .word {
   color: var(--bone);
   font-size: 56px; font-weight: 800; letter-spacing: -0.04em; line-height: 0.9;
@@ -857,7 +857,7 @@
   font-family: var(--mono);
   font-size: 11px;
   letter-spacing: 0.22em;
-  color: var(--dust);
+  color: var(--mute);
   text-align: right;
   line-height: 1.8;
 }
@@ -906,7 +906,7 @@
   color: var(--bone);
 }
 .axiom .body {
-  color: var(--dust);
+  color: var(--mute);
   font-size: 14px;
   line-height: 1.6;
   max-width: 50ch;
@@ -988,7 +988,7 @@
 .motion-card .mc-body {
   font-size: 13px;
   line-height: 1.55;
-  color: var(--dust);
+  color: var(--mute);
   margin-top: 12px;
   max-width: 36ch;
 }
@@ -1863,11 +1863,11 @@
   display: flex; justify-content: space-between; align-items: center;
   margin-top: 14px;
   font-family: var(--mono); font-size: 10px; letter-spacing: 0.22em;
-  color: var(--dust); text-transform: uppercase;
+  color: var(--mute); text-transform: uppercase;
 }
 .vl-caption .live-tag { display: inline-flex; align-items: center; gap: 8px; }
 .vl-caption .vl-src-link {
-  color: var(--dust); text-decoration: none;
+  color: var(--mute); text-decoration: none;
   display: inline-flex; align-items: center; gap: 8px;
   transition: color 120ms linear;
 }
@@ -1903,7 +1903,7 @@
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
 }
 .vl-note .n-tag { font-family: var(--mono); font-size: 10px; letter-spacing: 0.22em; color: var(--ember); }
-.vl-note p { color: var(--dust); font-size: 13px; line-height: 1.6; margin-top: 12px; }
+.vl-note p { color: var(--mute); font-size: 13px; line-height: 1.6; margin-top: 12px; }
 
 /* Thumbnail grid */
 .vl-tiles {
@@ -2125,7 +2125,7 @@
   white-space: nowrap;
 }
 .lk-fmt:hover { background: var(--char); color: var(--bone); }
-.lk-fmt:hover i { color: var(--dust); }
+.lk-fmt:hover i { color: var(--mute); }
 
 /* Image bank — filter bar */
 .ib-bar {
@@ -2158,7 +2158,7 @@
 .ib-chip span, .ib-mode button span { color: var(--stone); margin-left: 4px; }
 .ib-chip:hover, .ib-mode button:hover { border-color: var(--char); color: var(--char); }
 .ib-chip.on, .ib-mode button.on { background: var(--char); border-color: var(--char); color: var(--bone); }
-.ib-chip.on span, .ib-mode button.on span { color: var(--dust); }
+.ib-chip.on span, .ib-mode button.on span { color: var(--mute); }
 .ib-mode { display: flex; gap: 0; }
 .ib-mode button { border-radius: 0; margin-left: -1px; }
 .ib-mode button:first-child { border-radius: 999px 0 0 999px; margin-left: 0; }
