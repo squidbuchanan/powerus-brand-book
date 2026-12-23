@@ -182,7 +182,7 @@ a { color: inherit; text-decoration: none; }
   color: var(--char);
   font-weight: 600;
 }
-.rail nav a.active .tc-num { color: var(--ember); }
+.rail nav a.active .tc-num { color: var(--accent-text); }
 .rail nav .tc-num {
   color: var(--stone);
   font-variant-numeric: tabular-nums;
@@ -355,7 +355,7 @@ h4 {
 .motion-card .chip .cert-icon {
   filter: invert(1) brightness(1.05);
 }
-.chip.ember { border-color: var(--ember); color: var(--ember); }
+.chip.ember { border-color: var(--ember); color: var(--accent-text); }
 .chip.ember .dot { background: var(--ember); }
 .chip.invert { border-color: var(--bone); color: var(--bone); }
 .chip.invert .dot { background: var(--bone); }
@@ -500,7 +500,7 @@ h4 {
 .do-dont .item.do { color: var(--char); }
 .do-dont .item.do .tag { background: var(--char); color: var(--bone); border-color: var(--char); }
 .do-dont .item.dont { color: var(--char); }
-.do-dont .item.dont .tag { background: transparent; color: var(--ember); border-color: var(--ember); }
+.do-dont .item.dont .tag { background: transparent; color: var(--accent-text); border-color: var(--ember); }
 
 /* Misc */
 .dim { color: var(--graphite); }

@@ -55,9 +55,9 @@
 <section id="social" class="page">
   <span class="page-num">PG <span>22</span><span class="of">/</span>25</span>
   <div class="section-head">
-    <div class="meta"><span class="num" style="color:var(--ember)">22 / Application</span>Social<br/>System<br/><span style="color:var(--stone)">${SERIES.length} series · ${total} posts.</span></div>
+    <div class="meta"><span class="num" style="color:var(--accent-text)">22 / Application</span>Social<br/>System<br/><span style="color:var(--stone)">${SERIES.length} series · ${total} posts.</span></div>
     <div>
-      <h2>Social.</h2>
+      <h2>Social</h2>
       <p class="lede">Seven post series for Powerus channels. Each one is a repeatable layout, not a one-off: swap the photo, the readouts, and the line, and the system holds. Every post is 1080 × 1350.</p>
     </div>
   </div>

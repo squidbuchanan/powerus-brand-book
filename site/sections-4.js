@@ -39,7 +39,7 @@
   <div class="section-head">
     <div class="meta" style="color:var(--mute)"><span class="num" style="color:var(--bone)">21 / Video</span></div>
     <div>
-      <h2 style="color:var(--bone);">Video Library.</h2>
+      <h2 style="color:var(--bone);">Video Library</h2>
       <p class="lede" style="color:var(--mute);">The complete Powerus channel — ${total} films. Field documentary, product demonstrations, and mission footage from @powerususa. Select a frame below; it plays in the deck above. Newest first.</p>
     </div>
   </div>
