@@ -1,9 +1,10 @@
 /* ─────────────────────────────────────────────────────────────────
    Cover — reveal (runs after the hero intro, see hero-intro.js)
    • Mono scramble on the eyebrow, reference line and stat row
-   • Redaction-bar wipe on the three headline lines (line 3 stutters)
-   • Ember tracking rule sweeps the headline; brackets + TARGET · LOCKED
-     lock on, hold, then clear (the resting hero has no lock marks)
+   • Headline words scramble in one by one, same timing as power.us:
+     3 stepped frames, 80ms apart, 190ms between words
+   • Brackets + TARGET · LOCKED lock on, hold, then clear
+     (the resting hero has no lock marks)
    window.__playCover(delayMs) replays it (used by intro skip/replay).
    Start is offset by window.__coverDelay so it lands as the intro
    shutters open.
@@ -23,13 +24,13 @@
   const targets = [topEyebrow, refLine, ...statVals].filter(Boolean);
   targets.forEach(el => { el.dataset.final = el.textContent; });
 
-  // Ember tracking rule across the headline
+  // Lock brackets around the headline
   let fx = null;
   if (headline) {
     fx = document.createElement('div');
     fx.className = 'cover-fx';
     fx.setAttribute('aria-hidden', 'true');
-    fx.innerHTML = '<span class="rule"></span><i></i><i></i><i></i><i></i><span class="tag">TARGET · LOCKED</span>';
+    fx.innerHTML = '<i></i><i></i><i></i><i></i><span class="tag">TARGET · LOCKED</span>';
     headline.appendChild(fx);
   }
 
@@ -55,16 +56,49 @@
     });
   }
 
+  // Headline words
+  const REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const WORD_GAP = 190, FRAMES = 3, STEP = 80;
+  const words = headline ? [...headline.querySelectorAll('.w')] : [];
+  words.forEach(w => { w.dataset.final = w.textContent; });
+  const HEAD_POOL = 'ABCDEFGHJKLMNPQRSTUVWXYZ0123456789#%&/<>=+';
+  const ctx = document.createElement('canvas').getContext('2d');
+
+  // Random glyphs, letter case kept. Of 40 tries, use the one closest to the
+  // real word's width without passing it, so nothing overlaps or overflows.
+  function garble(word) {
+    const full = ctx.measureText(word).width;
+    let best = word, gap = Infinity;
+    for (let n = 0; n < 40; n++) {
+      const t = [...word].map(c => {
+        const g = HEAD_POOL[(Math.random() * HEAD_POOL.length) | 0];
+        return c === c.toLowerCase() ? g.toLowerCase() : g;
+      }).join('');
+      const d = full - ctx.measureText(t).width;
+      if (d >= 0 && d < gap) { gap = d; best = t; }
+    }
+    return best;
+  }
+
+  function restWord(w) { w.textContent = w.dataset.final; w.style.width = w.style.visibility = ''; }
+
+  function scrambleWord(w, delay) {
+    w.style.visibility = 'hidden';
+    at(delay, () => {
+      const cs = getComputedStyle(w);
+      ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      w.style.width = w.getBoundingClientRect().width + 'px';
+      w.style.visibility = '';
+      w.textContent = garble(w.dataset.final);
+    });
+    for (let k = 1; k < FRAMES; k++) at(delay + k * STEP, () => { w.textContent = garble(w.dataset.final); });
+    at(delay + FRAMES * STEP, () => restWord(w));
+  }
+
   function reset() {
     timers.forEach(clearTimeout); timers = [];
-    if (headline) {
-      headline.classList.remove('wipe-1', 'wipe-2', 'em-on', 'fx-on', 'fx-lock', 'fx-clear');
-      const l3 = headline.querySelector('.line:nth-child(5) .redact');
-      if (l3) { l3.style.transition = 'none'; l3.style.transform = 'scaleX(1)'; }
-      headline.querySelectorAll('.line .redact').forEach(r => { r.style.transition = 'none'; });
-      void headline.offsetWidth;
-      headline.querySelectorAll('.line:not(:nth-child(5)) .redact').forEach(r => { r.style.transition = ''; });
-    }
+    words.forEach(restWord);
+    if (headline) headline.classList.remove('fx-on', 'fx-lock', 'fx-clear');
     cover.classList.remove('cover-in');
   }
 
@@ -79,19 +113,13 @@
     if (refLine)    scramble(refLine,    D + 160, 340, 18);
     statVals.forEach((el, i) => scramble(el, D + 380 + i * 130, 360, 24));
 
-    if (!headline) return;
-    // Ember rule sweeps across the headline
+    if (!headline || REDUCED) return;
+    words.forEach((w, i) => scrambleWord(w, D + 120 + i * WORD_GAP));
+    const locked = D + 120 + (words.length - 1) * WORD_GAP + FRAMES * STEP;
     at(D + 120, () => headline.classList.add('fx-on'));
-    // Redaction bars retract
-    at(D + 520, () => headline.classList.add('wipe-1', 'wipe-2'));
-    const l3 = headline.querySelector('.line:nth-child(5) .redact');
-    if (l3) {
-      at(D + 520, () => { l3.style.transition = 'transform 140ms steps(2, end)'; l3.style.transform = 'scaleX(0.30)'; });
-      at(D + 760, () => { l3.style.transition = 'transform 70ms steps(1, end)'; l3.style.transform = 'scaleX(0)'; });
-    }
-    at(D + 900, () => headline.classList.add('em-on', 'fx-lock'));
+    at(locked + 40, () => headline.classList.add('fx-lock'));
     // Lock holds, then clears so the hero rests clean
-    at(D + 2300, () => headline.classList.add('fx-clear'));
+    at(locked + 1440, () => headline.classList.add('fx-clear'));
   }
 
   // Replay control — for presenting

@@ -35,6 +35,7 @@ Project settings if Vercel asks: Framework preset **Other**, no build command, o
 - `index.html`: page shell
 - `styles.css`, `sections.css`, `hero-intro.css`, `social.css`: styles
 - `v3.css`: V3.0 styling (Tektur headlines, buttons, grid), loaded last
+- `page-grid.js`: page grid behind every section (columns, section rules, gaps around content)
 - `assets/fonts/`: Tektur Custom R16 v2.9 and its license
 - `toc.js`, `sections*.js`, `social.js`, `reorder-motion.js`, `hero-intro.js`, `cover-motion.js`, `asset-bank.js`: content and behaviour, loaded in that order
 - `assets/logo/kit/`: logo downloads (SVG + large and small PNG)

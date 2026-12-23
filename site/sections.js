@@ -28,9 +28,9 @@ add(`
   </div>
 
   <div class="word" style="letter-spacing: -0.05em; line-height: 0.9;" data-headline>
-    <span class="line"><span class="line-ink">Powering</span><span class="redact" aria-hidden="true"></span></span><br/>
-    <span class="line"><span class="line-ink">The Future</span><span class="redact" aria-hidden="true"></span></span><br/>
-    <span class="line"><span class="line-ink">Of Autonomy</span><span class="redact" aria-hidden="true"></span></span>
+    <span class="line"><span class="w">Powering</span></span><br/>
+    <span class="line"><span class="w">the</span> <span class="w">Future</span></span><br/>
+    <span class="line"><span class="w">of</span> <span class="w">Autonomy</span></span>
   </div>
 
   <div class="bottom">

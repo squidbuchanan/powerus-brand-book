@@ -53,86 +53,12 @@
   word-break: break-word;
   hyphens: none;
 }
-.cover .word .em { color: inherit; }
-.cover .word .em { color: inherit; }
 
-/* ─── Cover headline — defense reveal ────────────────────────────
-   Each line is wrapped in a .line span with two children:
-     .line-ink    — the actual text (revealed via clip-path wipe L→R)
-     .redact      — a hard-edged dark bar covering the line; retracts L→R
-
-   No easing curves. Linear timing only. Hard cuts.
-   Sequence is driven from cover-motion.js by adding state classes.
-   ─────────────────────────────────────────────────────────────── */
-.cover .word .line {
-  position: relative;
-  display: inline-block;
-  /* Keep the line's box compact (don't disturb the parent's tight
-     line-height: 0.9). Descenders are handled below via a generous
-     bottom inset on the redaction bar + clip-path, both of which
-     extend OUTSIDE this box without affecting layout. */
-  overflow: visible;
-}
-.cover .word .line-ink {
-  display: inline-block;
-  /* Ink is always rendered. The redaction bar sits ON TOP and
-     retracts L→R to reveal the letterforms underneath — so you can
-     see the tops/bottoms of glyphs peeking above and below the bar
-     even before the wipe begins. */
-}
-.cover .word .redact {
-  position: absolute;
-  /* Slim censor bar — sits across the middle of the cap-height
-     stripe, leaving the tops of letterforms (P, b, l) and the
-     bottoms (descenders + baselines) visible. Reads as a real
-     redaction strike, not a full-line cover-up.
-     top/bottom are tuned so the bar sits visually centered on the
-     letterform's optical middle (not the typographic line box). */
-  top: 0.22em;
-  bottom: 0.10em;
-  left: -0.04em;
-  right: -0.04em;
-  background: var(--char);
-  transform-origin: right center;
-  transform: scaleX(1);
-  pointer-events: none;
-  z-index: 1;
-}
-
-/* The ember period — held back, then snapped in last */
-.cover .word .em {
-  display: inline-block;
-  opacity: 0;
-  transform: scale(1.6);
-}
-
-/* ── Reveal states, applied by cover-motion.js ──
-   .wipe-1/2     → line 1 + line 2 bars retract via CSS transitions
-   .em-on        → period punches in
-
-   Line 3 is animated in JS in two phases (see cover-motion.js) so it
-   can stutter mid-retract — a CSS transition can't pause cleanly.
-*/
-.cover .word.wipe-1 .line:nth-child(1) .redact {
-  transform: scaleX(0);
-  /* Mid-chunky sweet spot — 3 visible steps per line for line 1,
-     4 for line 2. Big enough jumps to read as mechanical, but not
-     so few that it feels like a hard cut. */
-  transition: transform 220ms steps(3, end);
-}
-.cover .word.wipe-2 .line:nth-child(3) .redact {
-  transform: scaleX(0);
-  transition: transform 340ms steps(4, end);
-}
-/* Line 3 (.line:nth-child(5)) — driven by inline transition + transform
-   from cover-motion.js so it can stutter mid-retraction. No reveal-state
-   selector needed here. */
-
-.cover .word.em-on .em {
-  opacity: 1;
-  transform: scale(1);
-  transition: opacity 0s, transform 0s;
-}
+/* ─── Cover headline ─────────────────────────────────────────────
+   One .line per row, one .w per word. cover-motion.js scrambles the
+   words in one by one; each word holds its real width meanwhile. */
+.cover .word .line { display: inline-block; white-space: nowrap; }
+.cover .word .w { display: inline-block; }
 .cover .bottom {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
