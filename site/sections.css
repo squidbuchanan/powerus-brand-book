@@ -394,25 +394,6 @@
 .t-mono { font-family: var(--mono); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; }
 
 /* Grid system diagram */
-.grid-demo {
-  background: var(--bone-2);
-  border: 1px solid var(--hairline);
-  padding: 32px;
-  position: relative;
-}
-.grid-cols {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 12px;
-  height: 280px;
-}
-.grid-cols > div { background: rgba(255, 98, 0, 0.10); border-top: 1px solid var(--ember); border-bottom: 1px solid var(--ember); }
-.grid-meta {
-  display: flex; justify-content: space-between;
-  font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; color: var(--graphite);
-  margin-top: 12px;
-}
-
 /* Iconography */
 .icon-row {
   display: grid;

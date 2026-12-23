@@ -43,8 +43,6 @@ section.page.dark .section-head .meta .num, section.page.dark h3 .num { color: v
 .index-grid .item .n, .ib-idx, .tmpl .id, .dl-group-head h3 .num { color: var(--graphite) !important; }
 .ib-jump span:last-child { color: inherit; }
 .ib-img:hover .ib-dl { background: var(--bone); color: var(--char); }
-.grid-cols > div { background: transparent; border: 0; border-left: 1px solid var(--hairline); }
-.grid-cols > div:last-child { border-right: 1px solid var(--hairline); }
 
 /* ── Buttons and links ─────────────────────────────────────────── */
 .web-button {
@@ -158,14 +156,6 @@ section.page.dark .section-head .meta .num, section.page.dark h3 .num { color: v
   .ib-bar .ib-mode button { padding-left: 10px; padding-right: 10px; }
 }
 
-/* ── Grid diagram: every line ends on another line ─────────────── */
-.grid-demo .grid-cols {
-  gap: 0;
-  border: 1px solid var(--hairline);
-  background: repeating-linear-gradient(to bottom, transparent 0 calc(25% - 1px), var(--hairline) calc(25% - 1px) 25%);
-}
-.grid-demo .grid-cols > div:first-child { border-left: 0; }
-.grid-demo .grid-cols > div:last-child { border-right: 0; }
 .t-mono { letter-spacing: 0.16em; }
 
 /* ── Phones: nothing wider than the page ───────────────────────── */
@@ -221,3 +211,43 @@ html.sp-lock section.page { isolation: auto; } /* the full-screen post viewer si
 @media (prefers-reduced-motion: reduce) { .pg-grid .in { transition: none; } }
 .page-num { right: calc(var(--pad) + 12px) !important; } /* inside the frame line */
 .index-grid .item .pg { padding-right: 12px; }
+
+/* ── Grid chapter: layout specimens ────────────────────────────────
+   Drawn on a 1456 x 840 screen; --u is one screen pixel. */
+.gs-set { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 24px; }
+.gs-fig { margin: 0; min-width: 0; }
+.gs-fig.wide { grid-column: 1 / -1; }
+.gs-box { container-type: inline-size; }
+.gs { --u: calc(100cqi / 1456); --ln: var(--pg-line); position: relative; height: calc(840 * var(--u)); overflow: hidden; background: var(--bone); color: var(--char); }
+.light .gs { box-shadow: inset 0 0 0 1px var(--pg-line); }
+.dark .gs { --ln: rgba(255, 255, 255, 0.12); background: #121211; color: var(--bone); }
+.hero .gs { --ln: rgba(255, 255, 255, 0.26); background: #121211; color: var(--bone); }
+.gs > * { position: absolute; }
+.gs .v { left: calc(var(--x) * var(--u)); top: calc(var(--a) * var(--u)); width: 1px; height: calc((var(--b) - var(--a)) * var(--u)); background: var(--ln); }
+.gs .h { left: 0; right: 0; top: calc(var(--y) * var(--u)); height: 1px; background: var(--ln); }
+.gs img { left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(var(--w) * var(--u)); height: calc(var(--h) * var(--u)); object-fit: cover; }
+.gs .shade { inset: 0; background: linear-gradient(rgba(18,18,17,.45), rgba(18,18,17,.2) 30%, rgba(18,18,17,.3)); }
+/* text is placed by its baseline: --y */
+.gs .w, .gs .k, .gs .n, .gs .tek { left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); line-height: 0; white-space: nowrap; }
+.gs .w, .gs .k, .gs .n { transform: translateY(-0.37em); }
+.gs .tek { transform: translateY(-0.32em); }
+.gs .w { font: 400 calc(23 * var(--u)) / 0 var(--sans); letter-spacing: 0.02em; text-transform: uppercase; }
+.gs .k { font: 500 calc(12 * var(--u)) / 0 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; opacity: .7; }
+.gs .n { font: 400 calc(24 * var(--u)) / 0 var(--sans); letter-spacing: -0.02em; }
+.gs .tek { font-size: calc(var(--f) * var(--u)); letter-spacing: -0.02em; }
+.gs .br::after { content: ""; position: absolute; left: -0.6em; right: -0.6em; top: -0.95em; height: 1.9em; --b: 0.42em;
+  background:
+    linear-gradient(currentColor 0 0) 0 0 / var(--b) 1px, linear-gradient(currentColor 0 0) 0 0 / 1px var(--b),
+    linear-gradient(currentColor 0 0) 100% 0 / var(--b) 1px, linear-gradient(currentColor 0 0) 100% 0 / 1px var(--b),
+    linear-gradient(currentColor 0 0) 0 100% / var(--b) 1px, linear-gradient(currentColor 0 0) 0 100% / 1px var(--b),
+    linear-gradient(currentColor 0 0) 100% 100% / var(--b) 1px, linear-gradient(currentColor 0 0) 100% 100% / 1px var(--b);
+  background-repeat: no-repeat; }
+.gs .btn { left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(270 * var(--u)); height: calc(72 * var(--u)); padding: 0 calc(25 * var(--u)); display: flex; align-items: center; justify-content: space-between; background: #121211; color: var(--bone); font: 500 calc(12 * var(--u)) / 1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; }
+.gs .btn em { font-style: normal; }
+.gs-fig figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; padding-top: 12px; font: 500 10.5px/1.5 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--graphite); }
+@container (max-width: 520px) {
+  .gs .w { font-size: calc(34 * var(--u)); }
+  .gs .n { font-size: calc(32 * var(--u)); }
+  .gs .k, .gs .btn { font-size: calc(20 * var(--u)); }
+}
+@media (max-width: 900px) { .gs-set { grid-template-columns: minmax(0, 1fr); } }

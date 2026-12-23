@@ -125,29 +125,33 @@ add(`
     <div class="meta"><span class="num" style="color:var(--accent-text)">11 / System</span>Grid<br/>&amp; Layout</div>
     <div>
       <h2>Grid</h2>
-      <p class="lede">The page grid is visible. Hairline columns run margin to margin, horizontal rules mark every section, and content sits in the cells between them.</p>
+      <p class="lede">The page grid is visible. Hairline columns run margin to margin, horizontal rules mark every section, and headlines, photos, and buttons line up with them.</p>
     </div>
   </div>
 
-  <div class="grid-demo">
-    <div class="grid-cols">
-      <div></div><div></div><div></div><div></div><div></div><div></div>
-      <div></div><div></div><div></div><div></div><div></div><div></div>
-    </div>
-    <div class="grid-meta">
-      <span>142 × 112 PX MODULE · 65 PX MARGIN</span>
-      <span>1 PX HAIRLINE</span>
-    </div>
+  <div class="gs-set">
+    <figure class="gs-fig wide hero">
+      <div class="gs-box"><div class="gs" role="img" aria-label="Hero layout: a full-bleed photo with five wide columns, stepped words seated on the lines, and the headline running margin to margin"><img src="assets/bank/guardian-3-hillside-launch.jpg" alt="" loading="lazy" style="--x:0;--y:0;--w:1456;--h:840"/><b class="shade"></b><i class="v" style="--x:55;--a:98;--b:840"></i><i class="v" style="--x:324;--a:98;--b:840"></i><i class="v" style="--x:593;--a:98;--b:840"></i><i class="v" style="--x:863;--a:98;--b:840"></i><i class="v" style="--x:1132;--a:98;--b:840"></i><i class="v" style="--x:1401;--a:98;--b:840"></i><i class="h" style="--y:98"></i><i class="h" style="--y:361"></i><i class="h" style="--y:427"></i><i class="h" style="--y:518"></i><i class="h" style="--y:624"></i><span class="w" style="--x:55;--y:361">Powering</span><span class="w" style="--x:593;--y:427">the</span><span class="w br" style="--x:863;--y:427">Future</span><span class="w" style="--x:1132;--y:518">of</span><span class="tek" style="--x:52;--y:783;--f:294">Autonomy</span></div></div>
+      <figcaption><span>Hero · 5 wide columns</span><span>Words sit on the lines</span></figcaption>
+    </figure>
+    <figure class="gs-fig dark">
+      <div class="gs-box"><div class="gs" role="img" aria-label="Dark section layout: headline above two photos that start and end on column lines"><i class="v" style="--x:55;--a:0;--b:112"></i><i class="v" style="--x:190;--a:0;--b:112"></i><i class="v" style="--x:324;--a:0;--b:112"></i><i class="v" style="--x:459;--a:0;--b:112"></i><i class="v" style="--x:593;--a:0;--b:112"></i><i class="v" style="--x:728;--a:0;--b:112"></i><i class="v" style="--x:863;--a:0;--b:112"></i><i class="v" style="--x:997;--a:0;--b:112"></i><i class="v" style="--x:1132;--a:0;--b:112"></i><i class="v" style="--x:1266;--a:0;--b:112"></i><i class="v" style="--x:1401;--a:0;--b:112"></i><i class="v" style="--x:55;--a:112;--b:340"></i><i class="v" style="--x:593;--a:112;--b:340"></i><i class="v" style="--x:728;--a:112;--b:340"></i><i class="v" style="--x:863;--a:112;--b:340"></i><i class="v" style="--x:997;--a:112;--b:340"></i><i class="v" style="--x:1132;--a:112;--b:340"></i><i class="v" style="--x:1266;--a:112;--b:340"></i><i class="v" style="--x:1401;--a:112;--b:340"></i><i class="v" style="--x:55;--a:340;--b:760"></i><i class="v" style="--x:863;--a:340;--b:760"></i><i class="v" style="--x:997;--a:340;--b:760"></i><i class="v" style="--x:1401;--a:340;--b:760"></i><i class="v" style="--x:55;--a:760;--b:840"></i><i class="v" style="--x:190;--a:760;--b:840"></i><i class="v" style="--x:324;--a:760;--b:840"></i><i class="v" style="--x:459;--a:760;--b:840"></i><i class="v" style="--x:593;--a:760;--b:840"></i><i class="v" style="--x:728;--a:760;--b:840"></i><i class="v" style="--x:863;--a:760;--b:840"></i><i class="v" style="--x:997;--a:760;--b:840"></i><i class="v" style="--x:1132;--a:760;--b:840"></i><i class="v" style="--x:1266;--a:760;--b:840"></i><i class="v" style="--x:1401;--a:760;--b:840"></i><i class="h" style="--y:112"></i><i class="h" style="--y:340"></i><i class="h" style="--y:760"></i><span class="k" style="--x:55;--y:166">// Missions</span><span class="tek" style="--x:52;--y:282;--f:118">In the Field</span><img src="assets/bank/firebreak-night-fireline.jpg" alt="" loading="lazy" style="--x:55;--y:340;--w:808;--h:300"/><img src="assets/bank/field-defense-overwatch.jpg" alt="" loading="lazy" style="--x:997;--y:340;--w:404;--h:300"/><span class="n" style="--x:55;--y:694">Wildfire response</span><span class="n" style="--x:997;--y:694">Defense and ISR</span></div></div>
+      <figcaption><span>Section · 10 columns</span><span>Photos hang on the columns</span></figcaption>
+    </figure>
+    <figure class="gs-fig light">
+      <div class="gs-box"><div class="gs" role="img" aria-label="Light section layout: three stepped labels on one rule, a large headline and a button two columns wide"><i class="v" style="--x:55;--a:0;--b:204"></i><i class="v" style="--x:190;--a:0;--b:204"></i><i class="v" style="--x:324;--a:0;--b:204"></i><i class="v" style="--x:459;--a:0;--b:204"></i><i class="v" style="--x:593;--a:0;--b:204"></i><i class="v" style="--x:728;--a:0;--b:204"></i><i class="v" style="--x:863;--a:0;--b:204"></i><i class="v" style="--x:997;--a:0;--b:204"></i><i class="v" style="--x:1132;--a:0;--b:204"></i><i class="v" style="--x:1266;--a:0;--b:204"></i><i class="v" style="--x:1401;--a:0;--b:204"></i><i class="v" style="--x:55;--a:204;--b:298"></i><i class="v" style="--x:324;--a:204;--b:298"></i><i class="v" style="--x:459;--a:204;--b:298"></i><i class="v" style="--x:728;--a:204;--b:298"></i><i class="v" style="--x:863;--a:204;--b:298"></i><i class="v" style="--x:1132;--a:204;--b:298"></i><i class="v" style="--x:1266;--a:204;--b:298"></i><i class="v" style="--x:1401;--a:204;--b:298"></i><i class="v" style="--x:55;--a:298;--b:392"></i><i class="v" style="--x:190;--a:298;--b:392"></i><i class="v" style="--x:324;--a:298;--b:392"></i><i class="v" style="--x:459;--a:298;--b:392"></i><i class="v" style="--x:593;--a:298;--b:392"></i><i class="v" style="--x:728;--a:298;--b:392"></i><i class="v" style="--x:863;--a:298;--b:392"></i><i class="v" style="--x:997;--a:298;--b:392"></i><i class="v" style="--x:1132;--a:298;--b:392"></i><i class="v" style="--x:1266;--a:298;--b:392"></i><i class="v" style="--x:1401;--a:298;--b:392"></i><i class="v" style="--x:55;--a:392;--b:676"></i><i class="v" style="--x:997;--a:392;--b:676"></i><i class="v" style="--x:1132;--a:392;--b:676"></i><i class="v" style="--x:1266;--a:392;--b:676"></i><i class="v" style="--x:1401;--a:392;--b:676"></i><i class="v" style="--x:55;--a:676;--b:840"></i><i class="v" style="--x:324;--a:676;--b:840"></i><i class="v" style="--x:459;--a:676;--b:840"></i><i class="v" style="--x:593;--a:676;--b:840"></i><i class="v" style="--x:728;--a:676;--b:840"></i><i class="v" style="--x:863;--a:676;--b:840"></i><i class="v" style="--x:997;--a:676;--b:840"></i><i class="v" style="--x:1132;--a:676;--b:840"></i><i class="v" style="--x:1266;--a:676;--b:840"></i><i class="v" style="--x:1401;--a:676;--b:840"></i><i class="h" style="--y:110"></i><i class="h" style="--y:204"></i><i class="h" style="--y:298"></i><i class="h" style="--y:392"></i><i class="h" style="--y:676"></i><span class="w" style="--x:55;--y:298">Procurement</span><span class="w" style="--x:459;--y:298">Partnership</span><span class="w br" style="--x:863;--y:298">Integration</span><span class="tek" style="--x:50;--y:582;--f:142">Let&rsquo;s Talk</span><span class="btn" style="--x:55;--y:720">Contact us<em>&rarr;</em></span></div></div>
+      <figcaption><span>Closing · 10 columns</span><span>Lines stop around the headline</span></figcaption>
+    </figure>
   </div>
 
   <div class="col-3" style="margin-top:48px;">
     <div>
       <h3><span class="num" style="color:var(--accent-text)">10.1</span> Page columns</h3>
-      <p>Columns about 142 px wide, from margin to margin. The outer two frame the page and run its full height. Rows sit in the open space between content, on a 112 px rhythm. Phones show the frame and section rules only.</p>
+      <p>Ten columns about 142 px wide, from margin to margin. A hero uses every second one, for five wide columns. The outer two frame the page and run its full height. Rows sit in the open space between content, on a 112 px rhythm. Phones show the frame and section rules only.</p>
     </div>
     <div>
       <h3><span class="num" style="color:var(--accent-text)">10.2</span> Hairline rules</h3>
-      <p>1px, char at 10% on bone or white at 8% on dark. Every line ends on another line. Lines never run through text, photos, or cards. Never thicker. Never colored.</p>
+      <p>1px, char at 10% on bone or white at 8% on dark. Every line ends on another line. Lines stop around text, photos, and cards. The hero is the one exception: its lines cross the photo, and its words sit on them. Never thicker. Never colored.</p>
     </div>
     <div>
       <h3><span class="num" style="color:var(--accent-text)">10.3</span> Callout cells</h3>
